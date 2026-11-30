@@ -101,6 +101,7 @@ async function loadLessonCatalog(grade){
 function replaceGradeGroups(grade,units){
   for(let i=groups.length-1;i>=0;i--)if(groups[i][0]===String(grade))groups.splice(i,1);
   groups.push(...units.map(x=>[x[0].split('::')[0],x[1],x[2],true,x[0]]));
+  if(String(grade)==='9')groups.push(['9','ملف شرح وتطبيق الوحدة الأولى',[['g9-u1-reference','ملف شرح وتطبيق الوحدة الأولى — الرياضة']],true,'g9-u1-reference']);
   if(String(grade)==='7')groups.push(['7','مراجعة اختبار أكتوبر · الصف الأول الإعدادي',[['october-review-grade7','مراجعة اختبار أكتوبر — الصف الأول الإعدادي']],true,'october-reviews-grade7']);
   if(String(grade)==='7')groups.push(['7','مراجعة شاملة · الوحدة الثانية · الصف الأول الإعدادي',[['grade7-unit2-review','المراجعة الشاملة للوحدة الثانية — العمر وأدوات الفصل والقواعد والامتحانان']],true,'grade7-unit2-review']);
   if(String(grade)==='8')groups.push(['8','مراجعة اختبار أكتوبر · الصف الثاني الإعدادي',[['october-review-grade8','مراجعة اختبار أكتوبر — الصف الثاني الإعدادي']],true,'october-reviews-grade8']);
