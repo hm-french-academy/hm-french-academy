@@ -314,6 +314,8 @@ async function validate(code,silent=false,requestedLesson=''){
       const e=data.error;
       msg(e==='expired'?'انتهت صلاحية الكود.':e==='device_mismatch'?'هذا الكود مرتبط بجهاز آخر.':e==='lesson_not_allowed'?'هذا الدرس غير مسموح لهذا الطالب.':e==='no_lessons'?'الكود صحيح ولكن لا توجد دروس مسموحة.':e==='missing_credentials'?'بيانات الدخول غير مكتملة.':e==='server_configuration_error'?'خدمة الدخول تحتاج إلى إصلاح إعدادات الخادم.':e==='lookup_failed'?'تعذر الوصول إلى بيانات الطالب الآن.':e==='device_bind_failed'?'تعذر ربط الكود بهذا الجهاز.':'كود الطالب غير صحيح أو غير مفعل.');
       localStorage.removeItem('hm_student_code');
+      form.classList.remove('hidden');
+      input.value=code;
       enter.disabled=false; return;
     }
     localStorage.setItem('hm_student_code',code);
@@ -353,6 +355,8 @@ async function validate(code,silent=false,requestedLesson=''){
     enter.disabled=false;
   }catch(e){
     msg(e?.name==='AbortError'?'استغرق التحقق أكثر من 10 ثوانٍ. حاول مرة أخرى.':'تعذر الاتصال بخدمة التحقق: '+(e?.message||'خطأ غير معروف'));
+    form.classList.remove('hidden');
+    input.value=code;
     enter.disabled=false;
   }
 }
@@ -376,9 +380,19 @@ if(loggedOut){
   history.replaceState(null,'','student-login.html');
 }
 if(switchMode){$('title').textContent='دخول درس آخر';$('hint').textContent='أدخل كود الدرس الجديد. سيحل محل الدرس الحالي على هذا الجهاز.'}
-if(switchMode)showResume(localStorage.getItem('hm_student_name')||'');
-// لا نتحقق تلقائيًا من الكود المحفوظ عند فتح الصفحة؛
- // حتى لا تتداخل جلسة قديمة مع إدخال كود جديد يدويًا.
+if(switchMode){
+  showResume(localStorage.getItem('hm_student_name')||'');
+}else if(!loggedOut){
+  // Restore the saved student code on this device, but always revalidate it
+  // with Supabase before showing the dashboard or opening a protected lesson.
+  const savedCode=normalizeCode(localStorage.getItem('hm_student_code')||'');
+  if(savedCode){
+    input.value=savedCode;
+    form.classList.add('hidden');
+    msg('جارٍ استعادة حسابك والتحقق من صلاحية الكود…');
+    validate(savedCode,true,target);
+  }
+}
 function normalizeCode(value){return String(value||'').normalize('NFKC').replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u2069\uFEFF]/g,'').replace(/[\u2010-\u2015\u2212]/g,'-').replace(/[\s\u00A0]+/g,'').toUpperCase();}
 </script>
 </body>
