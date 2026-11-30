@@ -61,7 +61,7 @@
 </section>
 <section class="page" id="questions">
 <div class="section-title"><span class="section-number">03</span><div><h2>التدريبات التطبيقية على الوحدة</h2><p>أجب بنفسك أولًا، ثم اضغط على الاختيار لمعرفة التصحيح. جميع الأسئلة مبنية على تدريبات الملف.</p></div></div>
-<div class="quiz-tools"><span class="score" id="score">الإجابات الصحيحة: 0 / 39</span><div class="progress"><span id="progressBar"></span></div><button class="reset-btn" id="resetQuiz">إعادة المحاولة</button></div>
+<div class="quiz-tools"><span class="score" id="score">الإجابات الصحيحة: 0 / 43</span><div class="progress"><span id="progressBar"></span></div><button class="reset-btn" id="resetQuiz">إعادة المحاولة</button></div>
 <div id="quizRoot"></div>
 </section>
 <section class="page" id="summary">
@@ -119,7 +119,11 @@ const questions=[
 {n:36,group:'Faire / Jouer / Pratiquer',q:'Nous ______ au football le vendredi.',opts:['faisons','jouons','pratiquons'],a:1},
 {n:37,group:'Faire / Jouer / Pratiquer',q:'Tu ______ au handball ?',opts:['fais','joues','pratiques'],a:1},
 {n:38,group:'Faire / Jouer / Pratiquer',q:'Vous ______ quel sport ?',opts:['faites','jouez','pratiquez'],a:0},
-{n:39,group:'Faire / Jouer / Pratiquer',q:'Je ne ______ pas de danse.',opts:['fais','joue','pratique'],a:0}
+{n:39,group:'Faire / Jouer / Pratiquer',q:'Je ne ______ pas de danse.',opts:['fais','joue','pratique'],a:0},
+{n:40,group:'Choisis la bonne réponse (situations)',q:'Tu demandes à ton ami son sport préféré, tu dis :',opts:['J’aime le football.','Quel sport préfères-tu ?','Je porte un maillot de bain.'],a:1},
+{n:41,group:'Choisis la bonne réponse (situations)',q:'Ton ami demande : « Pourquoi vas-tu au stade ? », tu dis :',opts:['Pour regarder un match.','Pour nager.','Pour jouer de la flûte.'],a:0},
+{n:42,group:'Choisis la bonne réponse (situations)',q:'Tu parles de l’arbitre, tu dis :',opts:['C’est la personne qui juge le match.','C’est la personne qui entraîne l’équipe.','C’est la personne qui applaudit l’équipe.'],a:0},
+{n:43,group:'Choisis la bonne réponse (situations)',q:'Ton ami veut savoir ce que l’entraîneur fait, tu dis :',opts:['Il entraîne l’équipe.','Il juge le match.','Il joue au tennis.'],a:0}
 ];
 const corrections=[
 {q:'Je fais au football.',answers:['Je joue au football.']},
@@ -129,7 +133,7 @@ const corrections=[
 ];
 const root=document.getElementById('quizRoot');let correct=new Set(),answered=new Set();
 function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,"'").replace(/[.!?]/g,'').replace(/\s+/g,' ').trim()}
-function updateScore(){document.getElementById('score').textContent='الإجابات الصحيحة: '+correct.size+' / 39';document.getElementById('progressBar').style.width=(answered.size/39*100)+'%'}
+function updateScore(){document.getElementById('score').textContent='الإجابات الصحيحة: '+correct.size+' / 43';document.getElementById('progressBar').style.width=(answered.size/43*100)+'%'}
 let currentGroup='';
 questions.forEach((q,i)=>{if(q.group!==currentGroup){currentGroup=q.group;const h=document.createElement('h3');h.style.cssText='color:#173a82;margin:22px 2px 8px';h.textContent=(q.n<=11?'1. ':q.n<=17?'2. ':q.n<=22?'3. ':q.n<=28?'4. ':q.n<=34?'5. ':'6. ')+q.group;root.appendChild(h)}
 const box=document.createElement('article');box.className='quiz-card';box.innerHTML='<div class="q-head"><b>السؤال '+q.n+'</b><span class="q-type">'+q.group+'</span></div><div class="question"></div><div class="options"></div><div class="feedback" aria-live="polite"></div>';box.querySelector('.question').textContent=q.q;
