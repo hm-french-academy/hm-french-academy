@@ -1,476 +1,803 @@
 {
   "id": "s1-u2-02",
-  "title": "Demander et dire l'âge et la date d'anniversaire",
-  "titleAr": "السؤال عن العمر وتاريخ الميلاد",
-  "source": "Club @dos Plus 1 — Unité 2, Le Club des artistes, pp. 25–28; cahier pp. 86–87. Les mois, les nombres 50–100, les questions et le verbe avoir sont reliés aux rubriques officielles de l'unité. Les dates de naissance, les invitations et la fête d'anniversaire constituent des contextes d'application/enrichissement; correspondance détaillée avec Bravo 2027 non certifiée sans accès au texte intégral.",
-  "status": "enriched-qa",
-  "objectiveAr": "السؤال عن العمر وذكره، السؤال عن تاريخ الميلاد وذكره، استخدام شهور السنة والأعداد من 50 إلى 100، بناء تاريخ كامل، والتحدث عن حفلة عيد الميلاد والهدايا في مواقف واقعية.",
+  "title": "Parler de la date d’anniversaire — jours, mois et nombres",
+  "titleAr": "الحديث عن تاريخ عيد الميلاد — أيام الأسبوع والشهور والأعداد",
+  "source": "الصور المرفوعة من كتاب Merci، Unité 2 «Demander et dire l’âge…», ص 105–116 (مصدر المحتوى المباشر).",
+  "status": "source-reviewed",
+  "objectiveAr": "التعرف على مفردات الوقت والاحتفال، تسمية أيام الأسبوع وشهور السنة، الحديث عن اليوم والشهر والتاريخ وسنة الميلاد، استخدام الأعداد من 50 إلى 100، وطرح أسئلة مناسبة عن العمر واليوم والشهر والموعد والكمية، ثم فهم رسائل ووصف حفلة عيد ميلاد.",
   "communication": [
-    "Demander l'âge",
-    "Dire son âge",
-    "Demander la date d'anniversaire",
-    "Dire la date d'anniversaire",
-    "Demander Tu es né(e) quand ?",
-    "Répondre avec une date complète",
-    "Parler d'une fête d'anniversaire",
-    "Inviter un camarade",
-    "Parler d'un cadeau",
-    "Comparer deux dates"
+    "Parler de la date d’anniversaire — الحديث عن تاريخ عيد الميلاد",
+    "Nommer les jours de la semaine — تسمية أيام الأسبوع",
+    "Nommer les mois de l’année — تسمية شهور السنة",
+    "Dire quel jour nous sommes — تحديد اليوم",
+    "Dire le mois et la date — تحديد الشهر والتاريخ",
+    "Dire l’année de naissance — تحديد سنة الميلاد",
+    "Demander l’âge — السؤال عن العمر",
+    "Demander quand et à quelle heure — السؤال عن الموعد والساعة",
+    "Demander combien — السؤال عن العدد والكمية",
+    "Décrire une fête d’anniversaire — وصف حفلة عيد الميلاد"
   ],
   "vocabulary": [
     {
-      "word": "janvier",
-      "translation": "يناير",
-      "category": "mois",
-      "example": "Mon anniversaire est en janvier."
-    },
-    {
-      "word": "février",
-      "translation": "فبراير",
-      "category": "mois",
-      "example": "Mon anniversaire est en février."
-    },
-    {
-      "word": "mars",
-      "translation": "مارس",
-      "category": "mois",
-      "example": "Je suis né en mars."
-    },
-    {
-      "word": "avril",
-      "translation": "أبريل",
-      "category": "mois",
-      "example": "Je suis né le 12 avril."
-    },
-    {
-      "word": "mai",
-      "translation": "مايو",
-      "category": "mois",
-      "example": "Mon anniversaire est en mai."
-    },
-    {
-      "word": "juin",
-      "translation": "يونيو",
-      "category": "mois",
-      "example": "Je suis née le 8 juin."
-    },
-    {
-      "word": "juillet",
-      "translation": "يوليو",
-      "category": "mois",
-      "example": "La fête est en juillet."
-    },
-    {
-      "word": "août",
-      "translation": "أغسطس",
-      "category": "mois",
-      "example": "Mon anniversaire est en août."
-    },
-    {
-      "word": "septembre",
-      "translation": "سبتمبر",
-      "category": "mois",
-      "example": "Je suis né en septembre."
-    },
-    {
-      "word": "octobre",
-      "translation": "أكتوبر",
-      "category": "mois",
-      "example": "Je suis née en octobre."
-    },
-    {
-      "word": "novembre",
-      "translation": "نوفمبر",
-      "category": "mois",
-      "example": "Mon anniversaire est en novembre."
-    },
-    {
-      "word": "décembre",
-      "translation": "ديسمبر",
-      "category": "mois",
-      "example": "La fête est en décembre."
-    },
-    {
-      "word": "anniversaire",
-      "translation": "عيد الميلاد",
-      "category": "événement",
-      "example": "C'est mon anniversaire aujourd'hui."
-    },
-    {
-      "word": "cadeau",
-      "translation": "هدية",
-      "category": "fête",
-      "example": "J'ai un cadeau pour Lina."
-    },
-    {
-      "word": "une fête",
-      "translation": "حفلة / احتفال",
-      "category": "fête",
-      "example": "Nous organisons une fête."
-    },
-    {
-      "word": "une date",
-      "translation": "تاريخ",
-      "category": "temps",
-      "example": "Quelle est la date ?"
-    },
-    {
       "word": "un jour",
       "translation": "يوم",
-      "category": "temps",
+      "category": "Noms masculins",
       "example": "Quel jour sommes-nous ?"
     },
     {
       "word": "un mois",
       "translation": "شهر",
-      "category": "temps",
-      "example": "Janvier est un mois de l'année."
+      "category": "Noms masculins",
+      "example": "Janvier est un mois de l’année."
     },
     {
-      "word": "une année",
-      "translation": "سنة",
-      "category": "temps",
-      "example": "Il a seize ans cette année."
+      "word": "un an",
+      "translation": "عام / سنة",
+      "category": "Noms masculins",
+      "example": "Nous sommes en 2026."
     },
     {
-      "word": "né / née",
-      "translation": "مولود / مولودة",
-      "category": "identité",
-      "example": "Je suis né le 12 avril."
+      "word": "un lieu",
+      "translation": "مكان",
+      "category": "Noms masculins",
+      "example": "La fête est au club."
     },
     {
-      "word": "inviter",
-      "translation": "يدعو",
-      "category": "fête",
-      "example": "J'invite mes amis à ma fête."
+      "word": "un projet",
+      "translation": "مشروع",
+      "category": "Noms masculins",
+      "example": ""
     },
     {
-      "word": "commencer",
-      "translation": "يبدأ",
-      "category": "fête",
-      "example": "La fête commence à six heures."
+      "word": "un cadeau",
+      "translation": "هدية",
+      "category": "Noms masculins",
+      "example": "J’ai un cadeau."
     },
     {
-      "word": "se terminer",
-      "translation": "ينتهي",
-      "category": "fête",
-      "example": "La fête se termine à huit heures."
-    },
-    {
-      "word": "souhaiter",
-      "translation": "يتمنى / يهنئ",
-      "category": "fête",
-      "example": "Je te souhaite un joyeux anniversaire."
-    },
-    {
-      "word": "souffler les bougies",
-      "translation": "يطفئ شموع عيد الميلاد",
-      "category": "fête",
-      "example": "Je souffle les bougies."
+      "word": "un ballon",
+      "translation": "كرة (بالونة)",
+      "category": "Noms masculins",
+      "example": ""
     },
     {
       "word": "un gâteau",
-      "translation": "كعكة",
-      "category": "fête",
-      "example": "Le gâteau est au chocolat."
+      "translation": "جاتوه",
+      "category": "Noms masculins",
+      "example": "Il y a un gâteau."
     },
     {
-      "word": "des bougies",
-      "translation": "شموع",
-      "category": "fête",
-      "example": "Il y a seize bougies sur le gâteau."
+      "word": "le week-end",
+      "translation": "نهاية الأسبوع",
+      "category": "Noms masculins",
+      "example": "Le samedi et le dimanche sont le week-end en France."
+    },
+    {
+      "word": "le temps",
+      "translation": "الوقت",
+      "category": "Noms masculins",
+      "example": ""
+    },
+    {
+      "word": "un anniversaire",
+      "translation": "عيد ميلاد",
+      "category": "Noms masculins",
+      "example": "C’est mon anniversaire."
+    },
+    {
+      "word": "un horaire",
+      "translation": "موعد",
+      "category": "Noms masculins",
+      "example": "À quelle heure est la fête ?"
+    },
+    {
+      "word": "un âge",
+      "translation": "عمر",
+      "category": "Noms masculins",
+      "example": "Quel âge as-tu ?"
+    },
+    {
+      "word": "un congé",
+      "translation": "عطلة",
+      "category": "Noms masculins",
+      "example": "Quel est ton jour de congé ?"
+    },
+    {
+      "word": "une date",
+      "translation": "تاريخ",
+      "category": "Noms féminins",
+      "example": "Quelle est la date ?"
+    },
+    {
+      "word": "une année",
+      "translation": "عام / سنة",
+      "category": "Noms féminins",
+      "example": ""
+    },
+    {
+      "word": "une fête",
+      "translation": "حفلة",
+      "category": "Noms féminins",
+      "example": "Je célèbre mon anniversaire."
+    },
+    {
+      "word": "une naissance",
+      "translation": "ميلاد",
+      "category": "Noms féminins",
+      "example": ""
+    },
+    {
+      "word": "une heure",
+      "translation": "ساعة",
+      "category": "Noms féminins",
+      "example": "À quelle heure ?"
+    },
+    {
+      "word": "une bougie",
+      "translation": "شمعة",
+      "category": "Noms féminins",
+      "example": ""
+    },
+    {
+      "word": "des vacances",
+      "translation": "إجازة",
+      "category": "Noms féminins",
+      "example": ""
     },
     {
       "word": "une invitation",
       "translation": "دعوة",
-      "category": "fête",
-      "example": "J'envoie une invitation à mes amis."
+      "category": "Noms féminins",
+      "example": ""
+    },
+    {
+      "word": "une félicitation",
+      "translation": "تهنئة",
+      "category": "Noms féminins",
+      "example": ""
+    },
+    {
+      "word": "une occasion",
+      "translation": "مناسبة",
+      "category": "Noms féminins",
+      "example": ""
+    },
+    {
+      "word": "commencer",
+      "translation": "يبدأ",
+      "category": "Verbes",
+      "example": "La fête commence à 20 heures."
+    },
+    {
+      "word": "organiser",
+      "translation": "ينظم",
+      "category": "Verbes",
+      "example": "J’organise une fête."
+    },
+    {
+      "word": "célébrer",
+      "translation": "يحتفل",
+      "category": "Verbes",
+      "example": "Je célèbre mon anniversaire."
+    },
+    {
+      "word": "fêter",
+      "translation": "يحتفل بـ",
+      "category": "Verbes",
+      "example": "Je fête mon anniversaire."
+    },
+    {
+      "word": "inviter",
+      "translation": "يدعو",
+      "category": "Verbes",
+      "example": "J’invite mes amis."
+    },
+    {
+      "word": "chanter",
+      "translation": "يغني",
+      "category": "Verbes",
+      "example": "Je chante à la fête."
+    },
+    {
+      "word": "manger",
+      "translation": "يأكل",
+      "category": "Verbes",
+      "example": "Nous mangeons un gâteau."
+    },
+    {
+      "word": "s’amuser",
+      "translation": "يتسلى",
+      "category": "Verbes",
+      "example": "Nous nous amusons."
+    },
+    {
+      "word": "se terminer",
+      "translation": "ينتهي",
+      "category": "Verbes",
+      "example": "La fête se termine à huit heures."
+    },
+    {
+      "word": "avoir",
+      "translation": "يمتلك",
+      "category": "Verbes",
+      "example": ""
+    },
+    {
+      "word": "né / née",
+      "translation": "مولود / مولودة",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "Je suis né le 12 mars. / Je suis née le 12 mars."
+    },
+    {
+      "word": "bon / bonne",
+      "translation": "جيد / جيدة",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": ""
+    },
+    {
+      "word": "premier / première",
+      "translation": "أول",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "Nous sommes le premier avril."
+    },
+    {
+      "word": "dernier / dernière",
+      "translation": "أخير",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": ""
+    },
+    {
+      "word": "avant",
+      "translation": "قبل",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "Le vendredi est avant le samedi."
+    },
+    {
+      "word": "après",
+      "translation": "بعد",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "Le jeudi est après le mercredi."
+    },
+    {
+      "word": "pour",
+      "translation": "لكي / من أجل",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "C’est pour mon anniversaire."
+    },
+    {
+      "word": "chaque",
+      "translation": "كل",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "Chaque vendredi, je vais au club."
+    },
+    {
+      "word": "aujourd’hui",
+      "translation": "اليوم",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "Aujourd’hui, c’est le 11 octobre."
+    },
+    {
+      "word": "et demi",
+      "translation": "ونصف",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": ""
+    },
+    {
+      "word": "quand… ?",
+      "translation": "متى؟",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "Quand tu es né ?"
+    },
+    {
+      "word": "à quelle heure… ?",
+      "translation": "في أي ساعة؟",
+      "category": "Adjectifs, adverbes, prépositions et expressions",
+      "example": "À quelle heure est la fête ?"
+    },
+    {
+      "word": "le samedi",
+      "translation": "السبت",
+      "category": "Les jours de la semaine",
+      "example": ""
+    },
+    {
+      "word": "le dimanche",
+      "translation": "الأحد",
+      "category": "Les jours de la semaine",
+      "example": ""
+    },
+    {
+      "word": "le lundi",
+      "translation": "الاثنين",
+      "category": "Les jours de la semaine",
+      "example": ""
+    },
+    {
+      "word": "le mardi",
+      "translation": "الثلاثاء",
+      "category": "Les jours de la semaine",
+      "example": ""
+    },
+    {
+      "word": "le mercredi",
+      "translation": "الأربعاء",
+      "category": "Les jours de la semaine",
+      "example": ""
+    },
+    {
+      "word": "le jeudi",
+      "translation": "الخميس",
+      "category": "Les jours de la semaine",
+      "example": ""
+    },
+    {
+      "word": "le vendredi",
+      "translation": "الجمعة",
+      "category": "Les jours de la semaine",
+      "example": ""
+    },
+    {
+      "word": "janvier",
+      "translation": "يناير",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "février",
+      "translation": "فبراير",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "mars",
+      "translation": "مارس",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "avril",
+      "translation": "أبريل",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "mai",
+      "translation": "مايو",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "juin",
+      "translation": "يونيو",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "juillet",
+      "translation": "يوليو",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "août",
+      "translation": "أغسطس",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "septembre",
+      "translation": "سبتمبر",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "octobre",
+      "translation": "أكتوبر",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "novembre",
+      "translation": "نوفمبر",
+      "category": "Les mois de l’année",
+      "example": ""
+    },
+    {
+      "word": "décembre",
+      "translation": "ديسمبر",
+      "category": "Les mois de l’année",
+      "example": ""
     }
   ],
   "numbers": {
     "range": "50-100",
     "core": [
-      "cinquante",
-      "soixante",
-      "soixante-dix",
-      "quatre-vingts",
-      "quatre-vingt-dix",
-      "cent"
+      "cinquante (50)",
+      "soixante (60)",
+      "soixante-dix (70)",
+      "quatre-vingts (80)",
+      "quatre-vingt-dix (90)",
+      "cent (100)"
     ],
     "practice": [
-      "cinquante et un",
-      "soixante-deux",
-      "soixante-dix",
-      "soixante-quinze",
-      "quatre-vingts",
-      "quatre-vingt-un",
-      "quatre-vingt-cinq",
-      "quatre-vingt-dix",
-      "quatre-vingt-dix-neuf",
-      "cent"
+      "cinquante et un (51)",
+      "soixante et onze (71)",
+      "soixante-douze (72)",
+      "soixante-treize (73)",
+      "soixante-quatorze (74)",
+      "soixante-quinze (75)",
+      "soixante-seize (76)",
+      "soixante-dix-sept (77)",
+      "soixante-dix-huit (78)",
+      "soixante-dix-neuf (79)",
+      "quatre-vingt-un (81)",
+      "quatre-vingt-deux (82)",
+      "quatre-vingt-dix (90)",
+      "quatre-vingt-onze (91)",
+      "quatre-vingt-douze (92)",
+      "quatre-vingt-treize (93)"
     ],
     "challenge": [
-      "58",
-      "64",
-      "71",
-      "79",
-      "80",
-      "81",
-      "88",
-      "90",
+      "24",
+      "39",
+      "48",
+      "53",
+      "61",
+      "72",
       "97",
-      "100"
+      "100",
+      "58",
+      "52",
+      "65",
+      "93",
+      "89",
+      "80",
+      "70"
     ]
   },
   "grammar": {
-    "title": "Avoir pour l'âge + anniversaire + date complète",
-    "explanationAr": "نستخدم avoir للتعبير عن العمر: J'ai quinze ans. للسؤال عن العمر يمكن استخدام Tu as quel âge ? أو Quel âge as-tu ? وللسؤال عن عيد الميلاد نستخدم C'est quand, ton anniversaire ? أو Quand est ton anniversaire ? وللسؤال عن تاريخ الميلاد: Tu es né(e) quand ? للإجابة عن تاريخ كامل نستخدم le + العدد + اسم الشهر، مثل le 12 avril، بينما نستخدم en + الشهر عند ذكر الشهر فقط.",
+    "title": "Les jours, les mois, la date et l’interrogation",
+    "explanationAr": "أولًا: أسماء أيام الأسبوع تسبقها أداة التعريف le عند الحديث عن يوم بعينه أو عادة متكررة. للتعبير عن التكرار يمكن استخدام chaque + اليوم دون أداة تعريف، أو tous les + اليوم مع جمع اليوم: chaque vendredi / tous les vendredis. في مصر يبدأ الأسبوع يوم السبت ويكون يوم الجمعة عطلة نهاية الأسبوع، أما في فرنسا فيبدأ الأسبوع يوم الاثنين ويكون السبت والأحد عطلة نهاية الأسبوع. ثانيًا: نستخدم en أو au mois de مع الشهر: en mai / au mois de mai. عند ذكر تاريخ كامل نستخدم le: le huit avril، ومع اليوم الأول نستخدم le premier avril. وعند ذكر السنة نستخدم en: en 2026. ثالثًا: للتعبير عن الميلاد نستخدم être né/née مع المطابقة: il est né، elle est née، ils sont nés، elles sont nées. رابعًا: نختار أداة الاستفهام حسب المطلوب: Quel âge للعمر، Quel jour لليوم، En quel mois للشهر، Quand للزمن، À quelle heure للساعة، Combien de / d’ للعدد والكمية.",
     "focus": [
-      "avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont",
-      "être في né/née",
-      "le + nombre + mois للتاريخ الكامل",
-      "en + mois عند ذكر الشهر فقط",
-      "التمييز بين né للمذكر وnée للمؤنث"
-    ],
-    "microDrills": [
-      {
-        "prompt": "J'___ seize ans.",
-        "answer": "ai"
-      },
-      {
-        "prompt": "Tu ___ quinze ans.",
-        "answer": "as"
-      },
-      {
-        "prompt": "Mon anniversaire est ___ mai.",
-        "answer": "en"
-      },
-      {
-        "prompt": "Je suis ___ le 12 avril.",
-        "answer": "né"
-      },
-      {
-        "prompt": "Je suis ___ le 24 mai.",
-        "answer": "née"
-      },
-      {
-        "prompt": "Mon anniversaire est ___ 8 juin.",
-        "answer": "le"
-      },
-      {
-        "prompt": "Nous ___ dix-sept ans.",
-        "answer": "avons"
-      }
+      "le + jour de la semaine",
+      "chaque + jour (sans article)",
+      "tous les + jour au pluriel",
+      "en + mois / au mois de + mois",
+      "le + date complète",
+      "le premier + mois pour le premier jour",
+      "en + année",
+      "être né / née / nés / nées selon le sujet",
+      "Quel âge… ? / Quel jour… ? / En quel mois… ?",
+      "Quand… ? / À quelle heure… ? / Combien de… ?"
     ],
     "examples": [
       {
-        "fr": "Tu as quel âge ?",
-        "ar": "كم عمرك؟"
+        "fr": "Le vendredi, je vais au club.",
+        "ar": "يوم الجمعة أذهب إلى النادي."
       },
       {
-        "fr": "J'ai quinze ans.",
-        "ar": "عمري خمسة عشر عامًا."
+        "fr": "Chaque vendredi, je vais au club.",
+        "ar": "كل يوم جمعة أذهب إلى النادي."
       },
       {
-        "fr": "Quel âge as-tu ? — J'ai seize ans.",
-        "ar": "كم عمرك؟ — عمري 16 عامًا."
+        "fr": "Tous les vendredis, je vais au club.",
+        "ar": "كل أيام الجمعة أذهب إلى النادي."
       },
       {
-        "fr": "C'est quand, ton anniversaire ?",
-        "ar": "متى عيد ميلادك؟"
+        "fr": "En Égypte, la semaine commence le samedi.",
+        "ar": "في مصر يبدأ الأسبوع يوم السبت."
       },
       {
-        "fr": "Mon anniversaire est en mai.",
-        "ar": "عيد ميلادي في مايو."
+        "fr": "Le vendredi, c’est le week-end en Égypte.",
+        "ar": "يوم الجمعة هو عطلة نهاية الأسبوع في مصر."
       },
       {
-        "fr": "Quand est ton anniversaire ?",
-        "ar": "متى عيد ميلادك؟"
+        "fr": "En France, la semaine commence le lundi.",
+        "ar": "في فرنسا يبدأ الأسبوع يوم الاثنين."
       },
       {
-        "fr": "Tu es né quand ? — Je suis né le 12 avril.",
-        "ar": "متى ولدت؟ — وُلدت في 12 أبريل."
+        "fr": "Le samedi et le dimanche, c’est le week-end en France.",
+        "ar": "السبت والأحد عطلة نهاية الأسبوع في فرنسا."
       },
       {
-        "fr": "Je suis née le 24 mai.",
-        "ar": "وُلدت في 24 مايو."
+        "fr": "Nous sommes en mai. / Nous sommes au mois de mai.",
+        "ar": "نحن في شهر مايو."
       },
       {
-        "fr": "J'ai 16 ans et mon anniversaire est le 24 mai.",
-        "ar": "عمري 16 عامًا وعيد ميلادي في 24 مايو."
+        "fr": "Nous sommes le huit avril.",
+        "ar": "نحن في الثامن من أبريل."
       },
       {
-        "fr": "La fête commence à six heures.",
-        "ar": "الحفلة تبدأ الساعة السادسة."
+        "fr": "Nous sommes le onze mars.",
+        "ar": "نحن في الحادي عشر من مارس."
+      },
+      {
+        "fr": "Nous sommes le premier avril.",
+        "ar": "نحن في الأول من أبريل."
+      },
+      {
+        "fr": "Nous sommes en 2026.",
+        "ar": "نحن في عام 2026."
+      },
+      {
+        "fr": "Il est né le 12 mars. / Elle est née le 12 mars.",
+        "ar": "هو وُلد في 12 مارس / هي وُلدت في 12 مارس."
+      },
+      {
+        "fr": "Ils sont nés en mai. / Elles sont nées en mai.",
+        "ar": "هم وُلدوا في مايو / هن وُلدن في مايو."
+      },
+      {
+        "fr": "Quel âge as-tu ? — J’ai 17 ans.",
+        "ar": "كم عمرك؟ — عمري 17 عامًا."
+      },
+      {
+        "fr": "Quel jour sommes-nous ? — Nous sommes mardi.",
+        "ar": "ما اليوم؟ — اليوم الثلاثاء."
+      },
+      {
+        "fr": "En quel mois sommes-nous ? — Nous sommes en avril.",
+        "ar": "في أي شهر نحن؟ — نحن في أبريل."
+      },
+      {
+        "fr": "Quand tu es né ? — Je suis né le 08 mars.",
+        "ar": "متى وُلدت؟ — وُلدت في 8 مارس."
+      },
+      {
+        "fr": "À quelle heure est la fête ? — La fête est à 20 heures.",
+        "ar": "في أي ساعة الحفلة؟ — الحفلة في الساعة الثامنة مساءً."
+      },
+      {
+        "fr": "Combien de mois il y a ? — Il y a douze mois.",
+        "ar": "كم عدد الشهور؟ — يوجد اثنا عشر شهرًا."
+      },
+      {
+        "fr": "Combien d’ordinateurs tu as ? — J’ai deux ordinateurs.",
+        "ar": "كم جهاز كمبيوتر لديك؟ — لدي جهازان."
       }
     ],
     "transformations": [
-      "en mai → le 12 mai",
-      "en avril → le 25 avril",
-      "80 → quatre-vingts",
-      "81 → quatre-vingt-un",
-      "90 → quatre-vingt-dix",
-      "99 → quatre-vingt-dix-neuf"
+      "Le vendredi → Chaque vendredi → Tous les vendredis",
+      "en mai → au mois de mai",
+      "Nous sommes le huit avril.",
+      "Nous sommes le premier avril.",
+      "2026 → en 2026",
+      "Il est né → Elle est née → Ils sont nés → Elles sont nées",
+      "quatre-vingts (80) → quatre-vingt-un (81)",
+      "quatre-vingt-dix (90) → quatre-vingt-douze (92)"
+    ],
+    "microDrills": [
+      {
+        "prompt": "La semaine commence en Égypte ___ samedi.",
+        "answer": "le"
+      },
+      {
+        "prompt": "En France, la semaine commence ___ lundi.",
+        "answer": "le"
+      },
+      {
+        "prompt": "___ vendredi, je vais au club. (كل يوم جمعة)",
+        "answer": "Chaque"
+      },
+      {
+        "prompt": "Nous sommes ___ mai.",
+        "answer": "en"
+      },
+      {
+        "prompt": "Nous sommes ___ premier avril.",
+        "answer": "le"
+      },
+      {
+        "prompt": "Nous sommes ___ 2026.",
+        "answer": "en"
+      },
+      {
+        "prompt": "Elle est ___ le 12 mars.",
+        "answer": "née"
+      },
+      {
+        "prompt": "Ils sont ___ en mai.",
+        "answer": "nés"
+      },
+      {
+        "prompt": "___ âge as-tu ?",
+        "answer": "Quel"
+      },
+      {
+        "prompt": "___ quel mois sommes-nous ?",
+        "answer": "En"
+      },
+      {
+        "prompt": "À ___ heure est la fête ?",
+        "answer": "quelle"
+      },
+      {
+        "prompt": "Combien ___ mois il y a ?",
+        "answer": "de"
+      }
     ]
   },
   "phonetics": [
-    "نطق أسماء الشهور مع التركيز على juin, juillet, août",
-    "نطق الأعداد 50-100 بوضوح",
-    "التدرب على quatre-vingts / quatre-vingt-un",
-    "التفريق بين soixante-dix وquatre-vingt-dix",
-    "التمييز السمعي بين né وnée داخل الجملة",
-    "التدرب على الإيقاع الطبيعي في Tu as quel âge ?",
-    "التدرب على الربط في J'ai seize ans"
+    "التدرب على نطق أسماء أيام الأسبوع السبعة بالترتيب.",
+    "التمييز في النطق بين juin وjuillet وjanvier.",
+    "التدرب على نطق الأعداد المركبة من 70 إلى 79.",
+    "التدرب على نطق quatre-vingts وquatre-vingt-un وquatre-vingt-dix.",
+    "قراءة تواريخ الميلاد مع le واسم الشهر.",
+    "التدرب على نطق né وnée داخل جملة."
   ],
   "conversation": {
+    "title": "Parler de la date d’anniversaire",
     "mode": "guided-roleplay",
     "lines": [
       {
         "speaker": "A",
-        "fr": "Tu as quel âge ?",
+        "fr": "Quel jour sommes-nous ?",
+        "ar": "ما اليوم؟"
+      },
+      {
+        "speaker": "B",
+        "fr": "Nous sommes mardi.",
+        "ar": "اليوم الثلاثاء."
+      },
+      {
+        "speaker": "A",
+        "fr": "En quel mois sommes-nous ?",
+        "ar": "في أي شهر نحن؟"
+      },
+      {
+        "speaker": "B",
+        "fr": "Nous sommes en avril.",
+        "ar": "نحن في أبريل."
+      },
+      {
+        "speaker": "A",
+        "fr": "Quel âge as-tu ?",
         "ar": "كم عمرك؟"
       },
       {
         "speaker": "B",
-        "fr": "J'ai quinze ans.",
-        "ar": "عمري خمسة عشر عامًا."
+        "fr": "J’ai 17 ans.",
+        "ar": "عمري 17 عامًا."
       },
       {
         "speaker": "A",
-        "fr": "C'est quand, ton anniversaire ?",
-        "ar": "متى عيد ميلادك؟"
+        "fr": "Quand tu es né ?",
+        "ar": "متى وُلدت؟"
       },
       {
         "speaker": "B",
-        "fr": "Mon anniversaire est en novembre.",
-        "ar": "عيد ميلادي في نوفمبر."
+        "fr": "Je suis né le 08 mars.",
+        "ar": "وُلدت في 8 مارس."
       },
       {
         "speaker": "A",
-        "fr": "Tu es né quand ?",
-        "ar": "متى ولدت؟"
+        "fr": "À quelle heure est la fête ?",
+        "ar": "في أي ساعة الحفلة؟"
       },
       {
         "speaker": "B",
-        "fr": "Je suis né le 12 avril. Et toi ?",
-        "ar": "وُلدت في 12 أبريل. وأنت؟"
+        "fr": "La fête est à 20 heures.",
+        "ar": "الحفلة في الساعة الثامنة مساءً."
       },
       {
         "speaker": "A",
-        "fr": "Je suis née le 24 mai. J'ai seize ans.",
-        "ar": "وُلدت في 24 مايو. عمري 16 عامًا."
+        "fr": "Qu’est-ce que tu fais à la fête ?",
+        "ar": "ماذا تفعل في الحفلة؟"
       },
       {
         "speaker": "B",
-        "fr": "Tu organises une fête pour ton anniversaire ?",
-        "ar": "هل تنظم حفلة لعيد ميلادك؟"
-      },
-      {
-        "speaker": "A",
-        "fr": "Oui, j'invite mes amis samedi.",
-        "ar": "نعم، أدعو أصدقائي يوم السبت."
-      },
-      {
-        "speaker": "B",
-        "fr": "Quel cadeau veux-tu ?",
-        "ar": "ما الهدية التي تريدها؟"
+        "fr": "Je chante et je danse à la fête.",
+        "ar": "أغني وأرقص في الحفلة."
       }
     ],
-    "rolePlay": "الطالب A يسأل عن العمر وتاريخ الميلاد ثم يواصل الحديث عن حفلة وهدية. بدّل الأدوار وغيّر العمر والشهر والتاريخ.",
-    "challenge": "أجرِ الحوار من الذاكرة دون قراءة النص، ثم أضف سؤالًا جديدًا عن موعد الحفلة."
+    "rolePlay": "تبادل الأدوار: اسأل زميلك عن اليوم والشهر والعمر وتاريخ الميلاد وموعد الحفلة، ثم أجب مستخدمًا جملًا كاملة.",
+    "challenge": "كوّن حوارًا جديدًا من 8 أسطر على الأقل، وغيّر اليوم والشهر والتاريخ والساعة."
   },
   "reading": {
-    "title": "L'anniversaire de Nour",
-    "text": "Nour a seize ans. Son anniversaire est le 18 octobre. Cette année, elle organise une petite fête chez elle. Elle invite six amis. La fête commence à cinq heures et se termine à huit heures. Ses amis apportent des cadeaux et un gâteau au chocolat. Nour souffle seize bougies et remercie ses amis. Elle est très contente.",
+    "title": "Documents — anniversaires et dialogues",
+    "text": "Jean : Mon anniversaire est chez moi. C’est le samedi 15/06. J’invite mes cousins et mes amis.\nMarie : Mon anniversaire est à la piscine. C’est le mercredi 20/08. J’invite mes camarades de classe.\nLucas : Mon anniversaire est au parc. C’est le dimanche 10/09. J’invite ma famille et mes voisins.\n\nAmir : Je fête mon anniversaire samedi 20/05. C’est une grande et belle fête. Elle est dans le jardin, chez moi. J’invite mes voisins du quartier et ma famille. Il y a beaucoup de cadeaux : un ballon vert-bleu, un livre et un vélo jaune. Nous dansons, chantons et mangeons un grand gâteau.\n\nAhmed : Quel est ton jour de congé ?\nPaul : C’est le dimanche en France. Et toi ?\nAhmed : Moi, c’est le vendredi. C’est différent en Égypte.\nPaul : Et ton anniversaire, c’est quand ?\nAhmed : Mon anniversaire est le 10/07.\nPaul : Moi, c’est le 1/03. Quels sont tes loisirs ?\nAhmed : J’aime écouter de la musique. Je joue aussi en ligne.\nPaul : J’aime lire des livres. Je regarde des films sur Internet.",
     "questions": [
       {
-        "q": "Quel âge a Nour ?",
-        "answer": "Elle a seize ans."
+        "q": "Où Jean organise-t-il sa fête d’anniversaire ?",
+        "answer": "Chez lui."
       },
       {
-        "q": "Quand est son anniversaire ?",
-        "answer": "Le 18 octobre."
+        "q": "À la fête, Lucas invite qui ?",
+        "answer": "Sa famille et ses voisins."
       },
       {
-        "q": "Combien d'amis invite-t-elle ?",
-        "answer": "Six amis."
+        "q": "Marie fête son anniversaire en quel mois ?",
+        "answer": "En août."
       },
       {
-        "q": "À quelle heure commence la fête ?",
-        "answer": "À cinq heures."
+        "q": "Lucas célèbre son anniversaire quel jour ?",
+        "answer": "Le dimanche."
       },
       {
-        "q": "À quelle heure se termine la fête ?",
-        "answer": "À huit heures."
+        "q": "Qu’est-ce qu’Amir décrit ?",
+        "answer": "Une fête."
       },
       {
-        "q": "Qu'est-ce que ses amis apportent ?",
-        "answer": "Des cadeaux et un gâteau au chocolat."
+        "q": "Amir invite qui à la fête ?",
+        "answer": "Ses voisins du quartier et sa famille."
       },
       {
-        "q": "Combien de bougies souffle Nour ?",
-        "answer": "Seize bougies."
+        "q": "Où est-ce qu’Amir organise la fête ?",
+        "answer": "Dans le jardin, chez lui."
       },
       {
-        "q": "Comment se sent-elle ?",
-        "answer": "Elle est très contente."
+        "q": "Quels cadeaux Amir reçoit-il ?",
+        "answer": "Un ballon vert-bleu, un livre et un vélo jaune."
+      },
+      {
+        "q": "Quel est le jour de congé de Paul ?",
+        "answer": "Le dimanche."
+      },
+      {
+        "q": "En quel mois est l’anniversaire d’Ahmed ?",
+        "answer": "En juillet."
+      },
+      {
+        "q": "Quelle est la passion d’Ahmed ?",
+        "answer": "La musique."
+      },
+      {
+        "q": "Qu’est-ce que Paul aime lire ?",
+        "answer": "Des livres."
       }
     ],
     "vocabularyFocus": [
-      "organiser",
-      "inviter",
-      "apporter",
-      "souffler",
-      "remercier",
-      "contente"
+      "chez moi",
+      "à la piscine",
+      "au parc",
+      "les cousins",
+      "les camarades de classe",
+      "les voisins",
+      "dans le jardin",
+      "des cadeaux",
+      "un gâteau",
+      "jour de congé",
+      "loisirs"
     ]
   },
   "listening": {
-    "task": "اسمع 8 جمل عن أعمار وتواريخ ميلاد مختلفة، ثم سجل العمر والشهر والتاريخ والكلمة الدالة على الحدث.",
+    "title": "Écouter les jours, les dates et les fêtes",
+    "instructionAr": "استمع إلى الجمل الفرنسية، ثم حدد اليوم أو الشهر أو التاريخ أو موعد الحفلة.",
     "items": [
-      "J'ai quinze ans.",
-      "Mon anniversaire est en janvier.",
-      "Je suis né le 21 mars.",
-      "Je suis née le 7 juillet.",
-      "Mon anniversaire est le 30 septembre.",
-      "La fête commence à six heures.",
-      "J'invite mes amis en décembre.",
-      "J'ai quatre-vingt-dix-neuf ans dans le jeu de rôle."
+      "En Égypte, la semaine commence le samedi.",
+      "En France, la semaine commence le lundi.",
+      "Nous sommes en mai.",
+      "Nous sommes le premier avril.",
+      "Je suis né le 12 mars.",
+      "Elle est née en octobre.",
+      "La fête est à 20 heures.",
+      "Il y a douze mois dans l’année."
     ],
-    "followUp": "بعد الاستماع، اكتب 3 جمل من الذاكرة عن الأشخاص الذين سمعت عنهم."
+    "followUp": "اكتب بعد الاستماع ثلاث جمل: واحدة عن يوم الأسبوع، وأخرى عن الشهر، وثالثة عن تاريخ الميلاد."
   },
   "speaking": {
-    "task": "قدّم نفسك في 8-10 جمل: العمر، تاريخ الميلاد، الشهر، تاريخ كامل، حفلة، ضيوف، هدية، وما تفعله في الحفلة.",
+    "task": "تحدث عن يومك وتاريخ ميلادك، ثم صف حفلة عيد ميلاد قصيرة.",
     "scaffold": [
-      "J'ai … ans.",
+      "Nous sommes … .",
       "Mon anniversaire est en … .",
       "Je suis né(e) le … .",
-      "J'organise une fête … .",
-      "J'invite … .",
-      "Je veux un cadeau … .",
-      "La fête commence … .",
-      "La fête se termine … ."
+      "J’ai … ans.",
+      "La fête est à … heures.",
+      "J’invite mes amis.",
+      "Je chante et je danse à la fête."
     ],
-    "challenge": "تحدث لمدة دقيقة كاملة دون قراءة الجمل المساعدة."
+    "challenge": "تحدث لمدة 45 ثانية مستخدمًا سؤالين على الأقل من أسئلة الدرس."
   },
   "writing": {
-    "task": "اكتب رسالة قصيرة من 10-12 جملة إلى صديق تدعوه إلى حفلة عيد ميلادك.",
-    "mustInclude": [
-      "العمر",
-      "الشهر",
-      "التاريخ الكامل",
-      "موعد بداية الحفلة",
-      "موعد انتهائها",
-      "دعوة صديق",
-      "هدية",
-      "جملة تهنئة"
-    ],
+    "task": "اكتب رسالة قصيرة إلى صديق عن حفلة عيد ميلادك، أو اكتب فقرة قصيرة تصف فيها الحفلة.",
+    "instructionAr": "اكتب 5–7 جمل. اذكر تاريخ الحفلة ومكانها والضيوف وموعدها وما تفعله فيها. يمكنك الاسترشاد بنموذج Amir في الصفحة 111.",
     "checklist": [
-      "استخدم avoir مع العمر",
-      "استخدم en مع الشهر",
+      "استخدم اليوم مع le بصورة صحيحة",
+      "استخدم الشهر مع en إذا ذكرت الشهر فقط",
       "استخدم le مع التاريخ الكامل",
-      "اكتب أسماء الشهور بالفرنسية بشكل صحيح",
-      "راجع الفرق بين né وnée"
+      "اكتب جملة عن المكان",
+      "اذكر من تدعو إلى الحفلة",
+      "استخدم فعلين على الأقل مما ورد في الدرس: chanter, manger, s’amuser"
     ]
   },
   "visualActivities": [
@@ -531,137 +858,182 @@
   ],
   "practice": [
     {
-      "question": "كيف تسأل عن العمر بطريقة طبيعية؟",
+      "question": "La semaine commence en Égypte …",
       "options": [
-        "Tu as quel âge ?",
-        "Tu es quel âge ?",
-        "Tu t'appelles quel âge ?"
+        "le samedi",
+        "le lundi",
+        "le vendredi"
       ],
       "answer": 0
     },
     {
-      "question": "أكمل: J'___ quinze ans.",
+      "question": "En France, le premier jour de la semaine est …",
       "options": [
-        "ai",
-        "suis",
-        "as"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "أكمل: Mon anniversaire est ___ mai.",
-      "options": [
-        "en",
-        "à",
-        "de"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "أكمل: Je suis ___ le 12 avril.",
-      "options": [
-        "né",
-        "ai",
-        "est"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "أي صيغة صحيحة للتاريخ الكامل؟",
-      "options": [
-        "le 12 avril",
-        "en 12 avril",
-        "à 12 avril"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "أي عدد هو 80؟",
-      "options": [
-        "soixante-dix",
-        "quatre-vingts",
-        "quatre-vingt-dix"
+        "le samedi",
+        "le lundi",
+        "le dimanche"
       ],
       "answer": 1
     },
     {
-      "question": "أي عدد هو 90؟",
+      "question": "أي صيغة تدل على التكرار؟",
       "options": [
-        "quatre-vingt-dix",
-        "soixante-dix",
-        "quatre-vingts"
+        "Chaque vendredi",
+        "Le vendredi est avant",
+        "Nous sommes vendredi"
       ],
       "answer": 0
     },
     {
-      "question": "اكتب 99 بالفرنسية.",
+      "question": "Nous sommes … mai.",
       "options": [
-        "quatre-vingt-dix-neuf",
-        "quatre-vingt-neuf",
-        "soixante-dix-neuf"
+        "en",
+        "le",
+        "à"
       ],
       "answer": 0
     },
     {
-      "question": "أي شهر يأتي بعد avril؟",
+      "question": "Nous sommes … premier avril.",
       "options": [
-        "mai",
-        "juin",
-        "mars"
+        "en",
+        "le",
+        "à"
       ],
-      "answer": 0
+      "answer": 1
     },
     {
-      "question": "أي شهر يأتي قبل septembre؟",
+      "question": "Nous sommes … 2026.",
       "options": [
-        "août",
-        "octobre",
-        "juillet"
+        "en",
+        "le",
+        "à"
       ],
       "answer": 0
     },
     {
       "question": "اختر الصيغة الصحيحة للمؤنث.",
       "options": [
-        "Je suis née le 24 mai.",
-        "Je suis né le 24 mai.",
-        "J'ai née le 24 mai."
+        "Elle est née en mai.",
+        "Elle est né en mai.",
+        "Elle a née en mai."
       ],
       "answer": 0
     },
     {
-      "question": "كيف تقول: عمري 17 عامًا؟",
+      "question": "Les filles sont … en septembre.",
       "options": [
-        "J'ai dix-sept ans.",
-        "Je suis dix-sept ans.",
-        "Je m'appelle dix-sept ans."
+        "né",
+        "née",
+        "nées"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Quel âge as-tu ? — J’ai …",
+      "options": [
+        "seize ans",
+        "le seize mai",
+        "en seize"
       ],
       "answer": 0
     },
     {
-      "question": "كيف تقول: عيد ميلادي في ديسمبر؟",
+      "question": "Quel jour sommes-nous ? — Nous sommes …",
       "options": [
-        "Mon anniversaire est en décembre.",
-        "Mon anniversaire est le décembre.",
-        "Mon anniversaire est à décembre."
+        "mardi",
+        "en avril",
+        "à 20 heures"
       ],
       "answer": 0
     },
     {
-      "question": "اختر العبارة المناسبة للدعوة.",
+      "question": "En quel mois sommes-nous ? — Nous sommes …",
       "options": [
-        "J'invite mes amis à ma fête.",
-        "Je suis mes amis à ma fête.",
-        "J'ai mes amis à ma fête."
+        "en avril",
+        "le mardi",
+        "à huit heures"
       ],
       "answer": 0
     },
     {
-      "question": "رتب: mois / mon / en / anniversaire / est / mai.",
+      "question": "À quelle heure est la fête ? — Elle est …",
       "options": [
-        "Mon anniversaire est en mai.",
-        "Mon est anniversaire mai en.",
-        "En mai mon est anniversaire."
+        "à 20 heures",
+        "en mai",
+        "le mardi"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Combien de mois y a-t-il dans l’année ?",
+      "options": [
+        "douze",
+        "vingt",
+        "cent"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "أي عدد يساوي 71؟",
+      "options": [
+        "soixante et onze",
+        "soixante-dix",
+        "quatre-vingt-un"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "اختر كتابة العدد 80 الصحيحة.",
+      "options": [
+        "quatre-vingts",
+        "quatre-vingt-un",
+        "quatre-vingt-dix"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "اختر كتابة العدد 81 الصحيحة.",
+      "options": [
+        "quatre-vingts-un",
+        "quatre-vingt-un",
+        "quatre-vingt-onze"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "اختر كتابة العدد 90 الصحيحة.",
+      "options": [
+        "soixante-dix",
+        "quatre-vingts",
+        "quatre-vingt-dix"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "اختر كتابة العدد 93 الصحيحة.",
+      "options": [
+        "quatre-vingt-treize",
+        "quatre-vingt-dix-trois",
+        "soixante-treize"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Le dimanche est entre … et …",
+      "options": [
+        "samedi et lundi",
+        "lundi et mardi",
+        "jeudi et vendredi"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "En France, … et … sont le week-end.",
+      "options": [
+        "samedi et dimanche",
+        "vendredi et samedi",
+        "dimanche et lundi"
       ],
       "answer": 0
     }
@@ -669,82 +1041,119 @@
   "assessment": {
     "questions": [
       {
-        "question": "أي فعل نستخدم مع العمر؟",
+        "question": "ما اليوم الأول من الأسبوع في مصر؟",
         "options": [
-          "avoir",
-          "être",
-          "aller"
+          "Le samedi",
+          "Le lundi",
+          "Le vendredi"
         ],
         "answer": 0
       },
       {
-        "question": "اختر الصيغة الصحيحة.",
+        "question": "ما اليوم الأول من الأسبوع في فرنسا؟",
         "options": [
-          "J'ai quinze ans.",
-          "Je suis quinze ans.",
-          "Je m'appelle quinze ans."
+          "Le dimanche",
+          "Le lundi",
+          "Le samedi"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "اختر الصيغة الصحيحة: كل يوم جمعة",
+        "options": [
+          "Chaque vendredi",
+          "Chaque les vendredis",
+          "Tous vendredi"
         ],
         "answer": 0
       },
       {
-        "question": "اختر الإجابة المناسبة: Tu es né quand ?",
+        "question": "كيف نقول: نحن في شهر مايو؟",
         "options": [
-          "Je suis né le 12 avril.",
-          "J'ai 15 ans.",
-          "Mon nom est Ali."
+          "Nous sommes en mai.",
+          "Nous sommes le mai.",
+          "Nous sommes à mai."
         ],
         "answer": 0
       },
       {
-        "question": "أي صيغة صحيحة للمؤنث؟",
+        "question": "كيف نكتب: نحن في الأول من أبريل؟",
         "options": [
-          "Je suis née le 24 mai.",
-          "Je suis né le 24 mai.",
-          "J'ai née le 24 mai."
+          "Nous sommes le premier avril.",
+          "Nous sommes en premier avril.",
+          "Nous sommes au premier avril."
         ],
         "answer": 0
       },
       {
-        "question": "أي صيغة صحيحة للشهر فقط؟",
+        "question": "اختر الجملة الصحيحة للمؤنث.",
         "options": [
-          "en mai",
-          "le mai",
-          "à mai"
+          "Elle est née le 12 mars.",
+          "Elle est né le 12 mars.",
+          "Elle a née le 12 mars."
         ],
         "answer": 0
       },
       {
-        "question": "أي عدد يساوي 90؟",
+        "question": "ما السؤال المناسب لمعرفة الساعة؟",
         "options": [
-          "quatre-vingt-dix",
-          "soixante-dix",
-          "quatre-vingts"
+          "À quelle heure… ?",
+          "En quel mois… ?",
+          "Quel jour… ?"
         ],
         "answer": 0
       },
       {
-        "question": "اكتب 84 بالفرنسية.",
+        "question": "ما السؤال المناسب لمعرفة العدد؟",
+        "options": [
+          "Combien de… ?",
+          "Quand… ?",
+          "Quel âge… ?"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "أي عدد يساوي 79؟",
+        "options": [
+          "soixante-dix-neuf",
+          "quatre-vingt-neuf",
+          "soixante-neuf"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "أي عدد يساوي 92؟",
+        "options": [
+          "quatre-vingt-douze",
+          "quatre-vingt-deux",
+          "soixante-douze"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "اكتب 85 بالحروف الفرنسية.",
         "type": "open",
-        "answer": "quatre-vingt-quatre"
+        "answer": "quatre-vingt-cinq"
       },
       {
-        "question": "تحدث لمدة 45-60 ثانية عن عمرك وتاريخ ميلادك وحفلتك.",
+        "question": "اكتب جملة صحيحة عن تاريخ ميلادك باستخدام le + التاريخ + الشهر.",
+        "type": "open",
+        "answer": "Je suis né(e) le … ."
+      },
+      {
+        "question": "تحدث عن حفلة عيد ميلادك في 4–6 جمل.",
         "type": "oral",
-        "answer": "إجابة شفوية مفتوحة تتضمن العمر والشهر والتاريخ والحفلة."
+        "answer": "إجابة شفوية مفتوحة تتضمن التاريخ والمكان والضيوف والساعة وما يحدث في الحفلة."
       }
     ],
     "journey": [
-      "البداية",
-      "المفردات",
-      "النطق",
-      "القواعد",
-      "المحادثة",
-      "التدريب",
-      "الفيديو",
-      "الألعاب",
-      "المراجعة الذكية",
-      "التقييم",
-      "التقدم"
+      "Observer",
+      "Vocabulaire",
+      "Grammaire",
+      "Conversation",
+      "Pratique",
+      "Production écrite",
+      "Évaluation"
     ]
   }
 }
