@@ -77,6 +77,7 @@ function lessonUrl(id){
   if(String(id)==='grade7-unit2-review')return 'grade7-unit2-review.html?lesson='+encodeURIComponent(id)+'&student=1&v=20261118-g7-review-route';
   if(String(id)==='s1-supp-01')return 'secondary-1-foundations-session-01.html?student=1&v=20261114-gamified';
   if(String(id)==='s1-supp-02')return 'secondary-1-foundations-session-02.html?student=1&v=20261203-pages5-8';
+  if(String(id)==='s1-supp-03')return 'secondary-1-foundations-session-03.html?student=1&v=20261203-pages9-12';
   // First secondary lessons use the dedicated secondary lesson studio.
   if(/^s1-u\d+-\d+$/i.test(String(id)))
     return 'secondary-1-lesson-studio.html?id='+encodeURIComponent(id)+'&section=observe&student=1&v=20261006-secondary-student-route';
