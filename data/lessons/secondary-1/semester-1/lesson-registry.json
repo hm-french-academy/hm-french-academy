@@ -169,6 +169,34 @@
         "performance report by learning station",
         "printable progress report"
       ]
+    },
+    {
+      "id": "s1-supp-02",
+      "title": "Parcours interactif — Grammaire et nombres de 0 à 50",
+      "titleAr": "مسار تفاعلي — القواعد والأعداد من 0 إلى 50",
+      "titleFr": "Parcours interactif — Grammaire et nombres de 0 à 50",
+      "source_pages": "الملف المجمع المرفوع — الصفحات 5–8",
+      "focus": [
+        "les trois groupes de verbes",
+        "conjugaison des verbes du premier groupe en -er",
+        "élision je → j’",
+        "manger et ranger avec nous",
+        "verbes pronominaux: se présenter et s’appeler",
+        "négation ne...pas",
+        "verbe avoir et ses usages",
+        "négation avec avoir: un/une/des → de",
+        "nombres de 0 à 50",
+        "et et trait d’union dans les nombres composés"
+      ],
+      "type": "supplemental-interactive",
+      "note": "امتداد تفاعلي من خمس محطات يغطي الصفحات 5–8 من الملف المجمع، بنفس نظام المسار الأول. يتضمن الشرح والأمثلة والتدريبات والتصحيح الفوري وحفظ التقدم محليًا.",
+      "experience_features": [
+        "interactive learning companion",
+        "points and achievement badges",
+        "French speech synthesis practice",
+        "saved student progress",
+        "performance report by learning station"
+      ]
     }
   ]
 }
