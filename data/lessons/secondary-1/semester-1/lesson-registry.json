@@ -197,6 +197,34 @@
         "saved student progress",
         "performance report by learning station"
       ]
+    },
+    {
+      "id": "s1-supp-03",
+      "title": "Parcours interactif — Identité, couleurs et présentation",
+      "titleAr": "مسار تفاعلي — بطاقة الهوية والألوان وتقديم النفس",
+      "titleFr": "Parcours interactif — Identité, couleurs et présentation",
+      "source_pages": "الملف المجمع المرفوع — الصفحات 9–12",
+      "focus": [
+        "fiche d’identité: nom, prénom, âge, adresse, ville",
+        "dialogue Au Club de classe",
+        "couleurs et articles le/l’",
+        "féminin des adjectifs de couleur",
+        "place et accord de la couleur après le nom",
+        "exprimer sa couleur préférée",
+        "se présenter: s’appeler, avoir, habiter, aimer",
+        "prépositions à, au, en pour le lieu d’habitation",
+        "mon/ma, ton/ta before vowel",
+        "interrogation: Comment, Quel/Quelle, Où, Qui"
+      ],
+      "type": "supplemental-interactive",
+      "note": "امتداد تفاعلي من خمس محطات يغطي الصفحات 9–12 من الملف المجمع، ويضم شرح المفردات والقواعد والأمثلة والتدريبات والتصحيح الفوري وحفظ التقدم محليًا.",
+      "experience_features": [
+        "interactive learning companion",
+        "points and achievement badges",
+        "French speech synthesis practice",
+        "saved student progress",
+        "performance report by learning station"
+      ]
     }
   ]
 }
