@@ -1,0 +1,2 @@
+Fresh GitHub Pages deployment trigger.
+Reason: create a new workflow run after the previous run accumulated duplicate github-pages artifacts during a failed-job rerun.
