@@ -69,6 +69,8 @@ async function loadLessonCatalog(grade){
     const r=await fetch(registryPath+'?v=20261001');
     if(!r.ok)throw new Error('registry '+r.status);
     const data=await r.json();
+    (data.lessons||[]).forEach(l=>{if(l.id)lessonLabels.set(l.id,[l.titleAr,l.titleFr,l.title].filter(Boolean).join(' — ')||l.id)});
+    (data.units||data.includedUnits||[]).forEach(u=>(u.lessons||[]).forEach(l=>{if(l.id)lessonLabels.set(l.id,[l.titleAr,l.titleFr,l.title].filter(Boolean).join(' — ')||l.id)}));
     const rawUnits=(data.includedUnits||data.units||[]).map((u,i)=>({id:u.id||('unit-'+(i+1)),titleAr:u.titleAr,titleFr:u.titleFr,lessons:u.lessons||[]}));
     if(!rawUnits.length && Array.isArray(data.lessons) && data.lessons.length){
       // Grade 7 registry stores lessons in one flat array; split them by their
