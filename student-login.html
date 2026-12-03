@@ -76,6 +76,7 @@ function lessonUrl(id){
   // Grade 7 Unit 2 review is a standalone protected review page.
   if(String(id)==='grade7-unit2-review')return 'grade7-unit2-review.html?lesson='+encodeURIComponent(id)+'&student=1&v=20261118-g7-review-route';
   if(String(id)==='s1-supp-01')return 'secondary-1-foundations-session-01.html?student=1&v=20261114-gamified';
+  if(String(id)==='s1-supp-02')return 'secondary-1-foundations-session-02.html?student=1&v=20261203-pages5-8';
   // First secondary lessons use the dedicated secondary lesson studio.
   if(/^s1-u\d+-\d+$/i.test(String(id)))
     return 'secondary-1-lesson-studio.html?id='+encodeURIComponent(id)+'&section=observe&student=1&v=20261006-secondary-student-route';
@@ -141,6 +142,7 @@ const LESSON_TITLES={
   's1-october-review':['مراجعة أكتوبر — الصف الأول الثانوي','Révision d’octobre — Première secondaire'],
   'bac2-u1-l1':['الوجبات اليومية','Les repas de la journée — Clé d’avenir · Unité 1'],
   's1-supp-01':['مسار تفاعلي شامل — التحية والتواصل وبناء الجملة','Parcours interactif — Saluer, communiquer et construire une phrase'],
+  's1-supp-02':['مسار تفاعلي — القواعد والأعداد من 0 إلى 50','Parcours interactif — Grammaire et nombres de 0 à 50'],
   's1-u1-01':['اللقاء والتعارف وتقديم النفس','Se présenter'],
   's1-u1-02':['تقديم والتعرف على الأصدقاء','Présenter et identifier ses copains'],
   's1-u1-03':['التحدث عن الصفات الشخصية','Parler du caractère'],
