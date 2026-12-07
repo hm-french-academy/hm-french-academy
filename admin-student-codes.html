@@ -37,7 +37,8 @@ main{padding:22px 14px 50px}.hero{display:flex;justify-content:space-between;ali
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
 import {SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY} from './js/supabase-config.js';
 const sb=createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY),API=SUPABASE_URL+'/functions/v1/admin-student-codes',$=x=>document.getElementById(x);
-let codes=[],curricula=[],sel=new Set(),lessons=new Set(),recent=[],qr=null;\nconst lessonLabels=new Map();
+let codes=[],curricula=[],sel=new Set(),lessons=new Set(),recent=[],qr=null;
+const lessonLabels=new Map();
 function lessonLabel(id){return lessonLabels.get(id)||id;}
 const stageNames={primary:'ابتدائي',preparatory:'إعدادي',secondary:'ثانوي'};
 const groups=[
