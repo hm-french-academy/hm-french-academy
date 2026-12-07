@@ -54,6 +54,7 @@ function msg(t,ok=false){status.textContent=t;status.className='status'+(ok?' ok
 function lessonUrl(id){
   localStorage.setItem('hm_student_current_lesson',id);
   if(String(id)==='g9-u1-reference')return 'grade9-unit1-reference.html?id='+encodeURIComponent(id)+'&student=1&v=20261130-g9-u1-reference';
+  if(String(id)==='g9-u2-reference')return 'grade9-unit2-reference.html?id='+encodeURIComponent(id)+'&student=1&v=20261207-g9-u2-reference';
   if(/^hm-enrich-g[4-8]$/i.test(String(id)))return 'enrichment.html?id='+encodeURIComponent(id)+'&student=1&v=20261111-enrichment';
   // Grade 4 face and possessive-face lessons use the same upgraded studio as the public lesson page.
   if(String(id)==='g4-l04'||String(id)==='g4-l05'||String(id)==='g4-l07')return 'grade-4-face-possessives-studio.html?id='+encodeURIComponent(id)+'&section=start&student=1&v=20261112-anatomy-illustrations-v6';
@@ -93,6 +94,7 @@ function lessonUrl(id){
 }
 const LESSON_TITLES={
   'g9-u1-reference':['ملف شرح وتطبيق الوحدة الأولى — الرياضة','Fiche de cours et d’application — Unité 1 · Le Sport'],
+  'g9-u2-reference':['ملف شرح وتطبيق الوحدة الثانية — الصحة والمستشفى','Fiche de cours et d’application — Unité 2 · La santé / L’hôpital'],
   'november-review-grade4':['مراجعة شهر نوفمبر — الصف الرابع الابتدائي','Révision de novembre — 4e primaire'],
   'november-review-grade6':['مراجعة شهر نوفمبر — الصف السادس الابتدائي','Révision de novembre — 6e primaire'],
   'november-review-grade7':['مراجعة شهر نوفمبر — الصف الأول الإعدادي','Révision de novembre — 1re préparatoire'],
