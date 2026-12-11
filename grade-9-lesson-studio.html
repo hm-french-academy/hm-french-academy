@@ -33,7 +33,7 @@ function render(){
  document.body.dataset.lessonSection=steps[idx][0];
  if(!d)return;
  if(steps[idx]?.[0]==='video'&&!hasVideo())idx=0;
- nav.innerHTML=steps.filter(s=>s[0]!=='video'||hasVideo()).map((s,i)=>`<button class="g9-step ${i===idx?'active':''} ${i<idx?'visited':''}" onclick="go(${i})"><span>${s[1]}</span><b>${s[2]}</b></button>`).join('');
+ nav.innerHTML=steps.filter(s=>s[0]!=='video'||hasVideo()).map((s,i)=>`<button class="g9-step ${i===idx?'active':''} ${i<idx?'visited':''}" onclick="go(steps.indexOf(s))"><span>${s[1]}</span><b>${s[2]}</b></button>`).join('');
  bar.style.width=(idx/(steps.length-1)*100)+'%';document.getElementById('progressText').textContent=`${idx+1} من ${steps.length}`;
  const k=steps[idx][0],j=d.journey||{};let b='';
  if(k==='start')b=`<div class="g9-welcome"><div class="g9-welcome-icon">🚀</div><div><span class="g9-eyebrow">BIENVENUE</span><h2>جاهز لبدء رحلة الدرس؟</h2><p>ستتدرج من المفردات إلى النطق والقواعد والمحادثة والتدريب ثم المراجعة والتقييم.</p><div class="g9-goals"><span>🖼️ ${j.vocabulary?.length||0} مفردة</span><span>🎧 نطق فرنسي</span><span>✍️ تدريب</span><span>🏆 تقييم</span></div></div></div>`;
