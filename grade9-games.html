@@ -41,7 +41,8 @@ const d=data[id]||data[parentId]||data['g9-u1-l1'];
 document.title='HM Academy | '+d.title;
 document.getElementById('title').textContent='🎮 '+d.title;
 document.getElementById('desc').textContent=d.desc;
-document.getElementById('back').href='grade9-lesson-standard.html?id='+encodeURIComponent(id)+'&section=games';
+const lessonPage=id.startsWith('g9-u3-')?'grade-9-lesson-studio.html':'grade9-lesson-standard.html';
+document.getElementById('back').href=lessonPage+'?id='+encodeURIComponent(id)+'&section=games';
 const hub=document.getElementById('hub'),game=document.getElementById('game');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=arr=>{const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -55,8 +56,8 @@ card('🧲','Drag & Drop · التصنيف','صنّف المفردات حسب ا
 card('🎤','Pronunciation Challenge','استمع إلى المفردة ثم اخترها من بين الخيارات.','pron')+
 card('📚','Vocabulary Challenge','تظهر المفردة أو معناها، ثم تختار المطابقة الصحيحة.','vocab')+
 card('⚡','Quiz Express','اختبار سريع متنوع من مفردات الدرس.','quiz')+
-'<article class="card"><div class="icon">📝</div><h2>التقييم الرسمي</h2><p>التقييم الأكاديمي منفصل عن الألعاب لقياس مدى إتقان الدرس.</p><a class="btn secondary" href="'+(id==='g9-u1-l1'?'grade9-u1-l1-standard.html?v=20260919-assessment-route#assessment':'grade9-lesson-standard.html?id='+encodeURIComponent(id)+'&section=assessment')+'">فتح الاختبار</a></article>'+
-'<article class="card"><div class="icon">↩️</div><h2>العودة إلى الدرس</h2><p>ارجع مباشرة إلى قسم الألعاب داخل الدرس.</p><a class="btn secondary" href="grade9-lesson-standard.html?id='+encodeURIComponent(id)+'&section=games">← العودة إلى الدرس</a></article>';
+'<article class="card"><div class="icon">📝</div><h2>التقييم الرسمي</h2><p>التقييم الأكاديمي منفصل عن الألعاب لقياس مدى إتقان الدرس.</p><a class="btn secondary" href="'+(id==='g9-u1-l1'?'grade9-u1-l1-standard.html?v=20260919-assessment-route#assessment':(id.startsWith('g9-u3-')?'grade-9-lesson-studio.html?id=':'grade9-lesson-standard.html?id=')+encodeURIComponent(id)+'&section=assessment')+'">فتح الاختبار</a></article>'+
+'<article class="card"><div class="icon">↩️</div><h2>العودة إلى الدرس</h2><p>ارجع مباشرة إلى قسم الألعاب داخل الدرس.</p><a class="btn secondary" href="'+lessonPage+'?id='+encodeURIComponent(id)+'&section=games">← العودة إلى الدرس</a></article>';
 
 let current='';
 const vocabQueues={};
