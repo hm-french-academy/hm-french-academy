@@ -686,5 +686,13 @@
   },
   "titleAr": "وسائل النقل والأماكن",
   "objectiveAr": "التعرف على وسائل النقل والأماكن والتمييز بين استخدام prendre لوسيلة النقل و aller للوجهة.",
-  "objectiveFr": "Identifier les moyens de transport et les lieux, puis utiliser prendre et aller correctement."
+  "objectiveFr": "Identifier les moyens de transport et les lieux, puis utiliser prendre et aller correctement.",
+  "files": {
+    "interactive": "lesson.html?id=grade8-u3-l1",
+    "reference": "data/lessons/grade-8/unit-3/reference_lecon1_unite3.html",
+    "assessment": "data/lessons/grade-8/unit-3/formal_assessment_lecon1_unite3.html",
+    "quiz": "interactive-assessment.html?lesson=grade8-u3-l1",
+    "games": "data/lessons/grade-8/unit-3/lesson-1-games.html",
+    "files": "lesson-files.html?lesson=grade8-u3-l1&v=20261005-files"
+  }
 }
