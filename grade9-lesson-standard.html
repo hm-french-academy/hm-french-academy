@@ -112,7 +112,7 @@ function render(){
 if(idx===5&&!hasLessonVideo())idx=0;
 if(id==='g9-u2-l1'){renderG9Health();return;}
 
-nav.innerHTML=steps.map((s,i)=>'<button class="'+(i===idx?'active':'')+'" onclick="go('+i+')">'+s[1]+' '+s[2]+'</button>').join('');
+nav.innerHTML=steps.filter((s,i)=>i!==5||hasLessonVideo()).map((s,i)=>'<button class="'+(i===idx?'active':'')+'" onclick="go('+i+')">'+s[1]+' '+s[2]+'</button>').join('');
 const v=data.journey?.vocabulary||[],g=data.journey?.grammar||[],c=data.journey?.conversation||[],p=data.journey?.practice||[],pr=data.journey?.pronunciation||[],vis=data.journey?.visual||[],a=data.journey?.assessment||[];
 let h='';
 if(idx===0)h=head('🚀 ضربة البداية',data.titleAr+' · '+data.titleFr+' · الصف الثالث الإعدادي')+'<div class="grid2"><div class="box"><h3>🎯 أهداف الدرس</h3><ul><li>فهم المفردات والتعبيرات الأساسية للدرس.</li><li>استخدام القواعد المرتبطة بالموضوع في جمل حقيقية.</li><li>التدرب على النطق والتواصل والتطبيق.</li><li>الانتقال من الفهم إلى الإنتاج ثم التقييم.</li></ul></div><div class="box"><h3>🧭 خريطة الدرس</h3><p>استكشف ← تعلم ← الأماكن والأشخاص ← افهم ← تواصل ← شاهد ← تدرب ← العب ← راجع ← قيّم.</p><div class="note"><b>المصدر:</b> الصفحات '+esc(data.sourcePages||'')+' من منهج Français simple 3.</div></div></div>';
@@ -198,6 +198,7 @@ const G9L3_DATA={
  }
 };
 function renderG9L3(){
+ if(idx===5&&!hasLessonVideo())idx=0;
  const d=G9L3_DATA,v=d.journey.vocabulary,g=d.journey.grammar,c=d.journey.conversation;
  nav.innerHTML=steps.map((s,i)=>'<button class="'+(i===idx?'active':'')+'" onclick="go('+i+')">'+s[1]+' '+s[2]+'</button>').join('');
  let h='';
