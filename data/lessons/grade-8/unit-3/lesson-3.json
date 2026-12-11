@@ -395,8 +395,9 @@
     "interactive": "lesson.html?id=grade8-u3-l3",
     "reference": "data/lessons/grade-8/unit-3/reference_lecon3_unite3.html",
     "assessment": "data/lessons/grade-8/unit-3/formal_assessment_lecon3_unite3.html",
-    "quiz": "data/lessons/grade-8/unit-3/interactive_assessment_lecon3_unite3.html",
-    "games": "data/lessons/grade-8/unit-3/lesson-3-games.html"
+    "quiz": "interactive-assessment.html?lesson=grade8-u3-l3",
+    "games": "data/lessons/grade-8/unit-3/lesson-3-games.html",
+    "files": "lesson-files.html?lesson=grade8-u3-l3&v=20261005-files"
   },
   "media": {
     "audio": true,
