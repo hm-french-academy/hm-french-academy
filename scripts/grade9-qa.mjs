@@ -22,7 +22,7 @@ else {
   const studio = fs.readFileSync(studioPath, 'utf8');
   for (const stage of stages) if (!studio.includes(`'${stage}'`)) failures.push(`studio: stage '${stage}' is not wired`);
   for (const marker of ['function render()','async function load()','data/lessons/grade-9/semester-1/','d.assessment||j.evaluation']) if (!studio.includes(marker)) failures.push(`studio: runtime guard '${marker}' missing`);
-  if (!studio.includes('cache:no-store') && !studio.includes('cache: \'no-store\'')) failures.push('studio: no-cache lesson loading guard');
+  if (!studio.includes('cache:no-store') && !studio.includes("cache:'no-store'") && !studio.includes("cache: 'no-store'")) failures.push('studio: no-cache lesson loading guard');
 }
 const registeredFiles = new Set();
 for (const lesson of lessons) {
