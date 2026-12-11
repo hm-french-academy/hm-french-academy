@@ -1,7 +1,7 @@
 {
   "grade": 9,
   "semester": 1,
-  "status": "content-build",
+  "status": "content-ready",
   "source": "3ème prép 1er semestre .pdf",
   "sourcePages": 93,
   "units": [
@@ -133,8 +133,8 @@
     "sourceGrounded": true,
     "ocrReviewed": true,
     "visualSourceCheckRequired": true,
-    "lessonFilesPresent": false,
-    "lessonFileCount": 0,
+    "lessonFilesPresent": true,
+    "lessonFileCount": 12,
     "lessonJourneyConsistent": true
   },
   "note": "External lesson-files pages are removed. Students open lesson content directly from the lesson pages."
