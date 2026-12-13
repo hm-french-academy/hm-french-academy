@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Cache-Control" content="no-store"><title>HM Academy | اختبار الصف الرابع</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#172b4d;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}.top{background:#fff;border-bottom:1px solid #e3eaf2;padding:14px max(18px,calc((100% - 980px)/2));display:flex;justify-content:space-between}.top a{color:#2456a6;text-decoration:none;font-weight:800}.wrap{max-width:980px;margin:auto;padding:20px}.hero,.card{background:#fff;border:1px solid #e0e7f0;border-radius:20px;padding:20px;margin-bottom:14px;box-shadow:0 8px 24px #1a36540a}.hero{color:#fff;background:linear-gradient(125deg,#17366f,#2867bd)}.hero h1{margin:0 0 8px;font-size:clamp(22px,4vw,32px)}.muted{line-height:1.8;opacity:.8}.tools{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}.timer{font-weight:900;background:#eff5ff;color:#1c559b;border-radius:12px;padding:9px 13px}.progress{height:8px;background:#e7edf5;border-radius:99px;overflow:hidden;margin:14px 0}.bar{height:100%;background:#2e9a70;width:0}.qcard{border:1px solid #e0e7f0;border-radius:16px;padding:16px;margin:12px 0}.qhead{display:flex;justify-content:space-between;gap:12px;color:#75849a;font-size:12px;font-weight:800}.question{font-size:18px;font-weight:800;line-height:1.8;margin:8px 0 12px}.fr{direction:ltr;unicode-bidi:embed;text-align:left}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}.opt{padding:12px;border:2px solid #dbe4ef;border-radius:12px;background:#fff;color:#203a5b;font-weight:700;cursor:pointer;text-align:center}.opt.selected{border-color:#2867bd;background:#edf5ff}.opt:disabled{cursor:default}.btn{border:0;border-radius:12px;padding:12px 18px;background:#245da9;color:#fff;font-weight:800;cursor:pointer}.btn.secondary{background:#edf3fb;color:#245da9;text-decoration:none;display:inline-block}.btn:disabled{opacity:.55;cursor:wait}.status{line-height:1.8;color:#ad3535;font-weight:700}.result{text-align:center}.result strong{font-size:34px;color:#245da9;display:block}.review-row{text-align:right;border-top:1px solid #e5ebf3;padding:12px 0;line-height:1.8}.correct{color:#17834e}.wrong{color:#b42318}.hidden{display:none!important}@media(max-width:600px){.wrap{padding:12px}.hero,.card{padding:15px}.top{padding:12px}}
+</style></head><body><header class="top"><a href="grade-4-term1-review.html">← مراجعة الترم الأول</a><strong>HM Academy</strong></header><main class="wrap"><section class="hero"><h1 id="title">اختبار إلكتروني</h1><p class="muted">محاولة واحدة لكل كود طالب في هذا الاختبار. تحفظ الإجابات والدرجة مركزيًا.</p></section><section class="card" id="app">جارٍ التحقق من صلاحية كود الطالب…</section></main>
+<script>
+const API='https://yvoprtjyxmurvcsaqsny.supabase.co/functions/v1/student-exam-attempt-g4';
+const LOGIN='https://yvoprtjyxmurvcsaqsny.supabase.co/functions/v1/student-code-login';
+const LESSON_ID='g4-term1-review';
+const EXAMS={
+'g4-term1-l01-v1':['01 · Les saisons','الفصول الأربعة'],
+'g4-term1-l02-v1':['02 · Les chiffres','الأرقام'],
+'g4-term1-l03-v1':['03 · L’heure','الساعة'],
+'g4-term1-l04-v1':['04 · Mon visage','الوجه'],
+'g4-term1-l05-v1':['05 · Possessifs — visage','صفات الملكية — الوجه'],
+'g4-term1-l06-v1':['06 · Le corps','الجسم'],
+'g4-term1-l07-v1':['07 · Possessifs — corps','صفات الملكية — الجسم']
+};
+const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),examId=params.get('exam')||'';
+let code='',device='',attempt=null,questions=[],answers={},timer=null,saving=false,submitting=false;
+function goLogin(){location.replace('student-link.html?lesson='+encodeURIComponent(LESSON_ID));}
+function request(body){return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...body,code,device_id:device,exam_id:examId}),cache:'no-store'}).then(async r=>{const d=await r.json().catch(()=>({}));if(!r.ok||!d.ok)throw new Error(d.error||'request_failed');return d;});}
+async function boot(){
+ if(!EXAMS[examId]){ $('app').textContent='الاختبار المطلوب غير متاح.';return;}
+ code=(localStorage.getItem('hm_student_code')||'').trim();device=localStorage.getItem('hm_student_browser_id')||'';
+ if(!code||!device){goLogin();return;}
+ try{
+  const auth=await fetch(LOGIN,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code,device_id:device,lesson_id:LESSON_ID}),cache:'no-store'}).then(r=>r.json());
+  if(!auth.ok||Number(auth.grade)!==4){goLogin();return;}
+  $('title').textContent=EXAMS[examId][0]+' — اختبار إلكتروني';
+  const data=await request({action:'start'});attempt=data.attempt;questions=data.questions||[];answers=attempt.answers||{};
+  if(attempt.status==='submitted'){showResult(data.review||[],attempt);return;}
+  renderExam();startTimer();
+ }catch(e){$('app').innerHTML='<p class="status">تعذر فتح الاختبار: '+String(e.message)+'</p><a class="btn secondary" href="grade-4-term1-review.html">العودة للمراجعة</a>';}
+}
+function renderExam(){
+ const app=$('app');app.innerHTML='';
+ const tools=document.createElement('div');tools.className='tools';
+ const count=document.createElement('strong');count.textContent=questions.length+' سؤالًا';tools.appendChild(count);
+ const timerBox=document.createElement('span');timerBox.className='timer';timerBox.id='timer';timerBox.textContent='45:00';tools.appendChild(timerBox);app.appendChild(tools);
+ const progress=document.createElement('div');progress.className='progress';progress.innerHTML='<div class="bar" id="bar"></div>';app.appendChild(progress);
+ const list=document.createElement('div');list.id='questionList';app.appendChild(list);
+ questions.forEach((q,i)=>{
+  const card=document.createElement('article');card.className='qcard';
+  const head=document.createElement('div');head.className='qhead';head.textContent='السؤال '+(i+1)+' من '+questions.length;card.appendChild(head);
+  const title=document.createElement('div');title.className='question'+(q.isFr?' fr':'');title.textContent=q.question;card.appendChild(title);
+  const opts=document.createElement('div');opts.className='options';
+  q.options.forEach(value=>{const b=document.createElement('button');b.className='opt'+(answers[String(i)]===value?' selected':'');b.textContent=value;b.type='button';b.onclick=()=>{answers[String(i)]=value;opts.querySelectorAll('button').forEach(x=>x.classList.toggle('selected',x===b));updateProgress();scheduleSave();};opts.appendChild(b)});
+  card.appendChild(opts);list.appendChild(card);
+ });
+ const footer=document.createElement('div');footer.className='tools';footer.style.marginTop='16px';
+ const hint=document.createElement('span');hint.className='muted';hint.textContent='يتم حفظ إجاباتك تلقائيًا أثناء الحل.';footer.appendChild(hint);
+ const submit=document.createElement('button');submit.className='btn';submit.textContent='تسليم الاختبار';submit.onclick=()=>submitExam(false);footer.appendChild(submit);app.appendChild(footer);updateProgress();
+}
+function updateProgress(){const n=Object.keys(answers).length;$('bar').style.width=(n/questions.length*100)+'%';}
+function scheduleSave(){if(saveTimer)clearTimeout(saveTimer);saveTimer=setTimeout(saveAnswers,700);}
+async function saveAnswers(){if(saving||submitting||!attempt||attempt.status!=='in_progress')return;saving=true;try{await request({action:'save',attempt_id:attempt.id,answers});}catch(e){if(e.message==='time_expired')submitExam(true);}finally{saving=false;}}
+function startTimer(){const end=new Date(attempt.expires_at).getTime();function tick(){const left=Math.max(0,Math.floor((end-Date.now())/1000));$('timer').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');if(left<=0){clearInterval(timer);submitExam(true);}}tick();timer=setInterval(tick,1000);}
+async function submitExam(auto){if(submitting||attempt.status!=='in_progress')return;if(!auto&&!confirm('هل تريد تسليم إجاباتك نهائيًا؟ لن تتمكن من إعادة المحاولة بهذا الكود.'))return;submitting=true;try{if(saveTimer)clearTimeout(saveTimer);const data=await request({action:'submit',attempt_id:attempt.id,answers});attempt=data.result;showResult(data.review||[],attempt,!!data.auto_submitted);}catch(e){$('app').insertAdjacentHTML('beforeend','<p class="status">تعذر التسليم: '+String(e.message)+'</p>');submitting=false;}}
+function showResult(review,record,auto=false){if(timer)clearInterval(timer);const app=$('app');app.innerHTML='<div class="result"><strong>'+record.score+' / '+record.total_questions+'</strong><h2>نتيجتك: '+record.percentage+'%</h2><p>'+(auto?'تم حفظ الاختبار بعد انتهاء الوقت.':'تم حفظ نتيجتك بنجاح على المنصة.')+'</p><a class="btn secondary" href="grade-4-term1-review.html">العودة للمراجعة الشاملة</a></div><h2>مراجعة الإجابات</h2>';review.forEach((r,i)=>{const row=document.createElement('div');row.className='review-row';const q=questions[i]?.question||r.question;row.innerHTML='<b>'+(i+1)+'. '+escapeHtml(q)+'</b><br><span class="'+(r.correct?'correct':'wrong')+'">'+(r.correct?'إجابتك صحيحة':'إجابتك: '+escapeHtml(r.chosen||'لم تجب'))+'</span><br>الإجابة الصحيحة: <b>'+escapeHtml(r.answer)+'</b>';app.appendChild(row)});}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+boot();
+</script></body></html>
