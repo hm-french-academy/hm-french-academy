@@ -2,6 +2,9 @@ name: Grade 4 Source Ingestion
 on:
   push:
     branches: [main]
+    paths:
+      - data/lessons/grade-4/4eme_Complet.zip
+      - .github/workflows/grade4-source-ingestion.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,11 +14,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Ingest original Grade 4 package
+      - name: Preserve protected Grade 4 runtime files and ingest source package
+        shell: bash
         run: |
+          set -euo pipefail
+          backup_dir="$(mktemp -d)"
+          protected=(
+            "01_Les_saisons/01_interactif_les_saisons.html"
+            "03_L_heure/01_interactif_lheure.html"
+            "07_Adjectifs_possessifs_corps/01_interactif_adjectifs_possessifs_corps.html"
+            "01_Les_saisons/04_examen_electronique_les_saisons.html"
+            "02_Les_chiffres/04_examen_electronique_les_chiffres.html"
+            "03_L_heure/04_examen_electronique_lheure.html"
+            "04_Mon_visage/04_examen_electronique_mon_visage.html"
+            "05_Adjectifs_possessifs_visage/04_examen_electronique_adjectifs_possessifs_visage.html"
+            "06_Le_corps/04_examen_electronique_le_corps.html"
+            "07_Adjectifs_possessifs_corps/04_examen_electronique_adjectifs_possessifs_corps.html"
+          )
+          for rel in "${protected[@]}"; do
+            current="data/lessons/grade-4/source/4eme_Complet/$rel"
+            if [ -f "$current" ]; then
+              mkdir -p "$backup_dir/$(dirname "$rel")"
+              cp "$current" "$backup_dir/$rel"
+            fi
+          done
           rm -rf data/lessons/grade-4/source
           mkdir -p data/lessons/grade-4/source
           unzip -q -o data/lessons/grade-4/4eme_Complet.zip -d data/lessons/grade-4/source
+          for rel in "${protected[@]}"; do
+            saved="$backup_dir/$rel"
+            if [ -f "$saved" ]; then
+              cp "$saved" "data/lessons/grade-4/source/4eme_Complet/$rel"
+            fi
+          done
           count=$(find data/lessons/grade-4/source/4eme_Complet -type f | wc -l)
           html=$(find data/lessons/grade-4/source/4eme_Complet -type f -name '*.html' | wc -l)
           docx=$(find data/lessons/grade-4/source/4eme_Complet -type f -name '*.docx' | wc -l)
@@ -24,10 +55,13 @@ jobs:
           test "$docx" -eq 14
           echo "Grade 4 source ingestion validated: $count files ($html HTML + $docx DOCX)."
       - name: Commit ingested source assets
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/lessons/grade-4/source
           git diff --cached --quiet && exit 0
           git commit -m 'chore(grade4): ingest original source assets'
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
