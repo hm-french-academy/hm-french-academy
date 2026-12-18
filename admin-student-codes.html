@@ -50,6 +50,7 @@ const groups=[
  ['9','الصف التاسع · Unité 1',[['grade9-u1-l3','الدرس الثالث']]],
  ['9','ملف شرح وتطبيق الوحدة الأولى',[['g9-u1-reference','ملف شرح وتطبيق الوحدة الأولى — الرياضة']],true,'g9-u1-reference'],
  ['9','ملف شرح وتطبيق الوحدة الثانية',[['g9-u2-reference','ملف شرح وتطبيق الوحدة الثانية — الصحة والمستشفى']],true,'g9-u2-reference'],
+ ['9','المراجعة النهائية — شرح وتدريب واختبارات',[['g9-final-review','المراجعة النهائية — شرح وتدريب واختبارات']],true,'g9finalreview'],
  ['10','الصف الأول الثانوي · مقدمة المرحلة',[['secondary-french-intro','مقدمة اللغة الفرنسية — بوابة الصف الأول الثانوي']]],
  ['11','الصف الثاني الثانوي · Clé d’avenir',[['bac2-u1-l1','Les repas de la journée — الوجبات اليومية · الوحدة الأولى / الدرس الأول']]],
  ['10','مراجعة أكتوبر · الصف الأول الثانوي',[['s1-october-review','مراجعة أكتوبر — الاختباران وبنك الأسئلة']]],
@@ -109,6 +110,7 @@ function replaceGradeGroups(grade,units){
   groups.push(...units.map(x=>[x[0].split('::')[0],x[1],x[2],true,x[0]]));
   if(String(grade)==='9')groups.push(['9','ملف شرح وتطبيق الوحدة الأولى',[['g9-u1-reference','ملف شرح وتطبيق الوحدة الأولى — الرياضة']],true,'g9-u1-reference']);
   if(String(grade)==='9')groups.push(['9','ملف شرح وتطبيق الوحدة الثانية',[['g9-u2-reference','ملف شرح وتطبيق الوحدة الثانية — الصحة والمستشفى']],true,'g9-u2-reference']);
+  if(String(grade)==='9')groups.push(['9','المراجعة النهائية — شرح وتدريب واختبارات',[['g9-final-review','المراجعة النهائية — شرح وتدريب واختبارات']],true,'g9finalreview']);
   if(String(grade)==='9')groups.push(['9','ملف شرح وتطبيق الوحدة الثالثة',[['g9-u3-reference','ملف شرح وتطبيق الوحدة الثالثة — الملابس ومحل الملابس']],true,'g9-u3-reference']);
   if(String(grade)==='7')groups.push(['7','مراجعة اختبار أكتوبر · الصف الأول الإعدادي',[['october-review-grade7','مراجعة اختبار أكتوبر — الصف الأول الإعدادي']],true,'october-reviews-grade7']);
   if(String(grade)==='7')groups.push(['7','مراجعة شاملة · الوحدة الثانية · الصف الأول الإعدادي',[['grade7-unit2-review','المراجعة الشاملة للوحدة الثانية — العمر وأدوات الفصل والقواعد والامتحانان']],true,'grade7-unit2-review']);
@@ -132,7 +134,7 @@ function replaceGradeGroups(grade,units){
   }[String(grade)];
   if(enrichment)groups.push([String(grade),'خطة الإثراء لمدة أسبوعين',[enrichment],true,'hm-enrichment-'+grade]);
 }
-const temps={secondaryIntro:['secondary-french-intro','s1-supp-01','s1-supp-02'],g4:['g4-l01','g4-l02','g4-l03','g4-l04','g4-l05','g4-l06','g4-l07'],g4first3:['g4-l01','g4-l02','g4-l03'],g7:['grade7-u1-l1','grade7-u1-l2'],g7u3:['grade7-u3-l1','grade7-u3-l2','grade7-u3-l3'],g8:['grade8-u1-l1','grade8-u1-l2'],g7october:['october-review-grade7'],g8october:['october-review-grade8'],g8unit2review:['grade8-unit2-review'],g7unit2review:['grade7-unit2-review'],secondaryOctober:['s1-october-review'],secondaryNovember:['november-review-grade10'],g4seasons:['grade4-seasons-review'],g6october:['october-review-grade6'],g4november:['november-review-grade4'],g6november:['november-review-grade6'],g7november:['november-review-grade7'],g8november:['november-review-grade8'],g9:['grade9-u1-l3'],g9reference:['g9-u1-reference'],g9u2reference:['g9-u2-reference'],g9u3reference:['g9-u3-reference'],enrich4:['hm-enrich-g4'],enrich5:['hm-enrich-g5'],enrich6:['hm-enrich-g6'],enrich7:['hm-enrich-g7'],enrich8:['hm-enrich-g8'],clear:[]};
+const temps={secondaryIntro:['secondary-french-intro','s1-supp-01','s1-supp-02'],g4:['g4-l01','g4-l02','g4-l03','g4-l04','g4-l05','g4-l06','g4-l07'],g4first3:['g4-l01','g4-l02','g4-l03'],g7:['grade7-u1-l1','grade7-u1-l2'],g7u3:['grade7-u3-l1','grade7-u3-l2','grade7-u3-l3'],g8:['grade8-u1-l1','grade8-u1-l2'],g7october:['october-review-grade7'],g8october:['october-review-grade8'],g8unit2review:['grade8-unit2-review'],g7unit2review:['grade7-unit2-review'],secondaryOctober:['s1-october-review'],secondaryNovember:['november-review-grade10'],g4seasons:['grade4-seasons-review'],g6october:['october-review-grade6'],g4november:['november-review-grade4'],g6november:['november-review-grade6'],g7november:['november-review-grade7'],g8november:['november-review-grade8'],g9:['grade9-u1-l3'],g9reference:['g9-u1-reference'],g9u2reference:['g9-u2-reference'],g9u3reference:['g9-u3-reference'],g9finalreview:['g9-final-review'],enrich4:['hm-enrich-g4'],enrich5:['hm-enrich-g5'],enrich6:['hm-enrich-g6'],enrich7:['hm-enrich-g7'],enrich8:['hm-enrich-g8'],clear:[]};
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const expired=c=>c.expires_at&&new Date(c.expires_at)<new Date();
 const soon=c=>c.expires_at&&!expired(c)&&new Date(c.expires_at)-Date.now()<=604800000;
