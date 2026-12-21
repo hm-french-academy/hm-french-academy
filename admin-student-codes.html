@@ -71,7 +71,7 @@ async function loadLessonCatalog(grade){
   if(catalogCache.has(key)){replaceGradeGroups(key,catalogCache.get(key));return}
   try{
     const registryPath=key==='9'?'data/lessons/grade-9/semester-1/lesson-registry.json':key==='10'?'data/lessons/secondary-1/semester-1/lesson-registry.json':'data/lessons/grade-'+key+'/lesson-registry.json';
-    const r=await fetch(registryPath+'?v=20261001');
+    const r=await fetch(registryPath+'?v=20261221');
     if(!r.ok)throw new Error('registry '+r.status);
     const data=await r.json();
     (data.lessons||[]).forEach(l=>{if(l.id)lessonLabels.set(l.id,[l.titleAr,l.titleFr,l.title].filter(Boolean).join(' — ')||l.id)});
