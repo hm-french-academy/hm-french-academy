@@ -110,6 +110,7 @@ async function loadLessonCatalog(grade){
 function replaceGradeGroups(grade,units){
   for(let i=groups.length-1;i>=0;i--)if(groups[i][0]===String(grade))groups.splice(i,1);
   groups.push(...units.map(x=>[x[0].split('::')[0],x[1],x[2],true,x[0]]));
+  if(String(grade)==='4')groups.push(['4','مراجعة الترم الأول — ملف المراجعة',[['g4-term1-file-review-2026','المراجعة الإلكترونية الشاملة — الترم الأول']],true,'g4-term1-file-review-2026']);
   if(String(grade)==='9')groups.push(['9','ملف شرح وتطبيق الوحدة الأولى',[['g9-u1-reference','ملف شرح وتطبيق الوحدة الأولى — الرياضة']],true,'g9-u1-reference']);
   if(String(grade)==='9')groups.push(['9','ملف شرح وتطبيق الوحدة الثانية',[['g9-u2-reference','ملف شرح وتطبيق الوحدة الثانية — الصحة والمستشفى']],true,'g9-u2-reference']);
   if(String(grade)==='9')groups.push(['9','المراجعة النهائية — شرح وتدريب واختبارات',[['g9-final-review','المراجعة النهائية — شرح وتدريب واختبارات']],true,'g9finalreview']);
