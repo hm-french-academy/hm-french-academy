@@ -15,6 +15,18 @@
 .answers{font-family:Arial,Tahoma,sans-serif;font-size:15px;line-height:1.9;font-weight:400}
 .reveal{font-family:Tahoma,Arial,sans-serif}
 @media(max-width:560px){.bodytext{font-size:15px!important}.bodytext .content-line{padding:8px;margin:6px 0}}
+
+.question{padding:13px 0;border-top:1px solid #edf1f5;direction:ltr;text-align:left}
+.prompt{font-size:16px;font-weight:600;line-height:1.75;margin-bottom:10px;color:#26364a}
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.choice{border:1px solid #cbd8e6;background:#f6f9fc;color:#183b60;border-radius:10px;padding:9px 14px;font:inherit;cursor:pointer;min-width:70px}
+.choice:disabled{opacity:1;cursor:default}.choice.correct{background:#e7f7ee;border-color:#22945d;color:#17633f}.choice.wrong{background:#fff0ef;border-color:#d95a51;color:#a52f28}
+.fill{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fill input{min-width:150px;max-width:100%;padding:10px;border:1px solid #cbd8e6;border-radius:9px;font:inherit;direction:ltr}
+.check{padding:9px 13px;background:#183b60;color:#fff;border:0;border-radius:9px;cursor:pointer}
+.feedback{display:block;margin-top:8px;font-weight:700}.good{color:#16804f}.bad{color:#b33c34}
+.passage{direction:ltr;text-align:left;background:#f5f8fc;border-left:4px solid var(--gold);padding:14px;border-radius:10px;margin:12px 0;font-size:16px}
+@media(max-width:560px){.prompt{font-size:15px}.choice{padding:8px 11px}}
 </style></head><body>
 <header class="top"><div class="brand">HM ACADEMY · FRANÇAIS</div><h1>المراجعة العامة في اللغة الفرنسية</h1><p>الصف الأول الإعدادي – الفصل الدراسي الأول</p><p>مراجعة تفاعلية متاحة لجميع الطلاب دون الحاجة إلى كود</p></header>
 <main class="wrap"><div class="notice">حل التدريبات بالترتيب، ثم اضغط على «إظهار الإجابات» أسفل كل تدريب للمراجعة الذاتية. تم الحفاظ على ترتيب التدريبات ومحتواها وفق ملف المراجعة المرفق.</div>
@@ -55,8 +67,74 @@ const E=[
 ["J. Compréhension écrite","31. Lis le texte : « Bonjour, je m’appelle Hana. J’ai douze ans. J’ai un frère et deux sœurs. Mon frère s’appelle Ali. Les deux sœurs s’appellent Sara et Rana. »\nChoisis : 1 Hana a … frère (un–une–deux) 2 Hana a … sœurs (un–une–deux)\n3 Le frère de Hana s’appelle (Mona–Rana–Ali) 4 Hana a … ans (onze–treize–douze)\n5 Hana dit « Bonjour ». Elle parle (le matin–le soir–la nuit)","1 un; 2 deux; 3 Ali; 4 douze; 5 le matin (وفق الاختيارات المتاحة)."],
 ["K. Expression","32. Complète le dialogue avec : va – merci – Comment – m’appelle – Quel – ai\n1 Karim : Bonjour ! Comment ça … ? 2 Dina : Ça va bien, … ! Et toi ?\n3 Karim : Ça va. … tu t’appelles ? 4 Dina : Je … Dina.\n5 Karim : … âge as-tu ? 6 Dina : J’… douze ans.","1 va; 2 merci; 3 Comment; 4 m’appelle; 5 Quel; 6 ai."]
 ];
+
 const root=document.getElementById('content');
-E.forEach((e,i)=>{const c=document.createElement('section');c.className='card';c.innerHTML='<span class="tag">التدريب '+(i+1)+' من 32</span><h2>'+e[0]+'</h2><div class="bodytext"></div><button class="reveal" type="button">إظهار الإجابات</button><div class="answers"></div>';e[1].split('\\n').forEach(line=>{const p=document.createElement('div');p.className='content-line';p.textContent=line;c.querySelector('.bodytext').appendChild(p)});c.querySelector('.answers').textContent='الإجابات / التصحيح:\n'+e[2];c.querySelector('button').onclick=()=>{const a=c.querySelector('.answers');const open=a.style.display==='block';a.style.display=open?'none':'block';c.querySelector('button').textContent=open?'إظهار الإجابات':'إخفاء الإجابات'};root.appendChild(c)});
-const cards=[...document.querySelectorAll('.card')];const obs=new IntersectionObserver(()=>{let n=cards.filter(c=>c.getBoundingClientRect().top<innerHeight*.72).length;document.getElementById('progressText').textContent=Math.min(n,32)+' من 32 تدريبًا';document.getElementById('progressBar').style.width=(Math.min(n,32)/32*100)+'%'},{threshold:0});cards.forEach(c=>obs.observe(c));
-document.getElementById('finish').onclick=()=>{document.getElementById('result').style.display='block';document.getElementById('result').scrollIntoView({behavior:'smooth'})};
+let total=0, answered=0, score=0;
+const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[’']/g,"'").replace(/[.!؟?،,:;]/g,'').trim();
+function parseAnswers(s){
+ return s.split(/;\\s*/).map(x=>x.replace(/^\\d+\\s*/, '').trim()).filter(Boolean);
+}
+function splitItems(src){
+ let t=src.replace(/\\n/g,' ').replace(/\\s+/g,' ').trim();
+ t=t.replace(/^\\d+\\.\\s*/,'');
+ const re=/(?:^|\\s)(\\d{1,2})[.)]\\s*/g, hits=[]; let m;
+ while((m=re.exec(t))!==null) hits.push({n:+m[1],start:m.index+m[0].length});
+ if(hits.length<2) return [t];
+ const out=[]; for(let i=0;i<hits.length;i++) out.push(t.slice(hits[i].start, i+1<hits.length?hits[i+1].index??re.lastIndex:t.length).trim());
+ // reliable slicing from next match start
+ return hits.map((x,i)=>t.slice(x.start,i+1<hits.length?hits[i+1].start-(String(hits[i+1].n).length+2):t.length).trim()).filter(Boolean);
+}
+function getItems(text){
+ let t=text.replace(/\\n/g,' ').replace(/\\s+/g,' ').trim();
+ // discard exercise instruction before first numbered item
+ const re=/(?:^|\\s)(\\d{1,2})[.)]\\s*/g, hits=[];let m;
+ while((m=re.exec(t))!==null) hits.push({n:m[1],start:re.lastIndex,matchStart:m.index});
+ if(!hits.length)return [t];
+ return hits.map((x,i)=>t.slice(x.start,i+1<hits.length?hits[i+1].matchStart:t.length).trim()).filter(Boolean);
+}
+function optionsFrom(item){
+ const p=item.match(/\\(([^()]*(?:–|-|—)[^()]*)\\)\\s*$/);
+ if(p)return p[1].split(/\\s*[–—-]\\s*/).map(x=>x.trim()).filter(Boolean);
+ const ab=item.match(/(?:^|\\s)a\\)\\s*([\\s\\S]+)$/i);
+ if(ab){const vals=[...item.matchAll(/(?:^|\\s)([abc])\\)\\s*([\\s\\S]*?)(?=(?:\\s+[abc]\\)\\s)|$)/gi)].map(x=>x[2].trim());if(vals.length>1)return vals;}
+ return null;
+}
+function cleanPrompt(s){return s.replace(/\\s*[a-c]\\)\\s*/g,' / ').replace(/\\s+/g,' ').trim();}
+E.forEach((e,idx)=>{
+ const card=document.createElement('section');card.className='card';
+ const title=document.createElement('h2');title.textContent=e[0];
+ const tag=document.createElement('span');tag.className='tag';tag.textContent='التدريب '+(idx+1)+' من '+E.length;
+ card.append(tag,title);
+ let raw=e[1].replace(/^\\d+\\.\\s*/,'');
+ // preserve reading passages as a shared prompt before questions
+ const passage=(idx===29||idx===30)?(raw.match(/«[\\s\\S]*?»/)||[])[0]:'';
+ if(passage){const p=document.createElement('div');p.className='passage';p.textContent=passage;card.append(p);raw=raw.replace(passage,'');}
+ const items=getItems(raw);
+ const answers=parseAnswers(e[2]);
+ items.forEach((item,j)=>{
+  const row=document.createElement('div');row.className='question';
+  const prompt=document.createElement('div');prompt.className='prompt';prompt.textContent=(j+1)+'. '+cleanPrompt(item);row.append(prompt);
+  const answer=answers[j]||'';
+  const opts=optionsFrom(item);
+  let control;
+  if(opts && opts.length){
+   control=document.createElement('div');control.className='choices';
+   opts.forEach(opt=>{const b=document.createElement('button');b.type='button';b.className='choice';b.textContent=opt;b.onclick=()=>choose(b,opt,answer,row);control.append(b)});
+  }else if(/vrai|faux|\\(\\s*\\)/i.test(item)){
+   control=document.createElement('div');control.className='choices';['Vrai','Faux'].forEach(opt=>{const b=document.createElement('button');b.type='button';b.className='choice';b.textContent=opt;b.onclick=()=>choose(b,opt,answer,row);control.append(b)});
+  }else{
+   control=document.createElement('div');control.className='fill';const input=document.createElement('input');input.type='text';input.placeholder='اكتب إجابتك هنا';input.setAttribute('aria-label','إجابتك');const check=document.createElement('button');check.className='check';check.type='button';check.textContent='تصحيح';const feedback=document.createElement('span');feedback.className='feedback';check.onclick=()=>{if(!input.value.trim())return;answered++;const ok=norm(input.value)===norm(answer.replace(/^.*?\\b(?:a|b|c)\\s*/i,''));if(ok)score++;feedback.textContent=ok?'✓ إجابة صحيحة':'✗ الإجابة الصحيحة: '+answer;feedback.className='feedback '+(ok?'good':'bad');input.disabled=true;check.disabled=true;updateProgress()};control.append(input,check,feedback);
+  }
+  row.append(control);card.append(row);total++;
+ });
+ root.append(card);
+});
+function choose(btn,val,correct,row){
+ if(row.dataset.done)return;row.dataset.done='1';answered++;const ok=norm(val)===norm(correct.replace(/^.*?\\b(?:a|b|c)\\s*/i,''));if(ok)score++;
+ row.querySelectorAll('.choice').forEach(b=>{b.disabled=true;if(norm(b.textContent)===norm(correct))b.classList.add('correct')});
+ if(!ok)btn.classList.add('wrong');
+ const f=document.createElement('div');f.className='feedback '+(ok?'good':'bad');f.textContent=ok?'✓ إجابة صحيحة':'✗ الإجابة الصحيحة: '+correct;row.append(f);updateProgress();
+}
+function updateProgress(){document.getElementById('progressText').textContent=answered+' من '+total+' سؤال تم حله';document.getElementById('progressBar').style.width=(answered/Math.max(total,1)*100)+'%'}
+document.getElementById('finish').onclick=()=>{const box=document.getElementById('result');box.style.display='block';box.innerHTML='<h2>نتيجتك</h2><p>'+score+' إجابة صحيحة من '+answered+' سؤال تمت الإجابة عنه.</p><p>عدد الأسئلة غير المجابة: '+(total-answered)+'</p><button class="secondary" onclick="location.reload()">إعادة الاختبار</button>';box.scrollIntoView({behavior:'smooth'})};
 </script></body></html>
