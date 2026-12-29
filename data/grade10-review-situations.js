@@ -29,7 +29,7 @@ window.HM_REVIEW[4]=[
 ["Tu prends congé de tes camarades, qu’est-ce que tu dis ?","Au revoir !|Bonjour !|Merci !|Ciao !|Excuse-moi !",[0,3]],
 ["Ton ami te demande de décrire ton sac à dos, qu’est-ce qu’il dit ?","Comment est ton sac ?|Tu as un sac à dos ?|Tu as combien de sacs ?|Décris ton sac à dos !|De quelle couleur est la trousse ?",[0,3]],
 ["Ton copain parle beaucoup, qu’est-ce que tu dis ?","Il est gourmand.|C’est bla-bla-bla.|Il est muet.|Il est bavard.|Il est timide.",[1,3]],
-["Tu présentes ton copain, qu’est-ce que tu dis ?","C’est le kit de Fadi.|Moi, c’est Fadi.|C’est Théo.|Voici Karim.|C’est Salwa.",[1,3]],
+["Tu présentes ton copain, qu’est-ce que tu dis ?","C’est le kit de Fadi.|Moi, c’est Fadi.|C’est Théo.|Voici Karim.|C’est Salwa.",[2,3]],
 ["Tu demandes à ton ami quand est son anniversaire, qu’est-ce que tu dis ?","En quel mois sommes-nous ?|Quelle est la date d’aujourd’hui ?|Quand es-tu né ?|Quelle est ta date d’anniversaire ?|Où tu habites ?",[2,3]],
 ["Tu indiques à ton copain ce qu’il y a dans ta trousse, qu’est-ce que tu dis ?","Il y a des livres.|Il y a un bureau.|Il y a des stylos.|Il y a des crayons.|Il y a un sac à dos.",[2,3]],
 ["Tu demandes à ton ami ce qu’il aime au lycée, qu’est-ce que tu dis ?","Quel âge as-tu ?|Comment ça va ?|Quels sont tes goûts au lycée ?|Comment est ton lycée ?|Qu’est-ce que tu aimes au lycée ?",[2,4]],
