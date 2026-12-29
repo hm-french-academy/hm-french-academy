@@ -56,7 +56,7 @@ window.HM_REVIEW={
 ["Ali et moi … 17 ans.","avez|ont|as|avons",3],
 ["Nous avons congé … vendredi.","l’|la|le|les",2],
 ["Julie a un portable …","bleue|jaune|violets|blanche",1],
-["Moi, … habite à Louxor.","il|j’|je|tu",2],
+["Moi, … habite à Louxor.","il|j’|je|tu",1],
 ["Le samedi, c’est … jour de la semaine.","un|une|des|de",0],
 ["Où … Ali et Sami ?","habitent|habite|habites|habitez",0],
 ["Tu es né … ? – Le 12 mars.","quoi|quand|comment|où",1],
