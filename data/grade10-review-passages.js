@@ -1,0 +1,6 @@
+window.HM_PASSAGES=[
+"Bonjour tout le monde ! Moi, c’est Alex. J'ai 15 ans. Je vais au lycée \"Saint-Michel\". J'aime les maths et le français. J'ai une guitare. Je déteste la géographie et le dessin. J'aime le mardi, je vais à la bibliothèque. J’aime lire. Le samedi soir, je vais au cinéma avec mes copains. Et vous, qu'est-ce que vous aimez ?",
+"Salut mes amis ! Je m’appelle Lara François. J’ai 16 ans et j’habite à Paris. J’aime ma chambre, elle est grande et bien rangée. Dans ma chambre, il y a un bureau, deux raquettes de tennis et une petite bibliothèque parce que j’aime beaucoup lire. L’ordinateur et les maquettes sont sur le bureau.",
+"Je m’appelle Richard et j’ai 16 ans et demi. Je vais au lycée. J’aime la peinture et la musique, je déteste les maths, j’adore le samedi car je vais au club pour jouer au tennis avec mes amis. Le dimanche, je vais au cinéma avec mes cousins.",
+"Salut ! Je m'appelle Théo Martin. J'ai 16 ans. J'aime le foot et le tennis. Je n'aime pas le noir. J'ai un frère jumeau, il s'appelle Thomas, il aime le basket et le bleu. J'ai deux copains de classe, ils s'appellent Jean et Pierre."
+];
